@@ -195,3 +195,81 @@
   .privacy-inner{padding:26px 22px 22px}
   .privacy-inner h3{font-size:21px}
 }
+
+/* ===================== Revision 6 (October 2026) ===================== */
+
+/* ---------- 02 · Manufacturer network ---------- */
+.nw{display:grid;grid-template-columns:.72fr 1.28fr;gap:48px;align-items:center}
+.nw-copy h2 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400;color:var(--wine)}
+.nw-intro{color:var(--muted);font-size:16px;line-height:1.8;max-width:420px;margin-top:22px}
+.nw-legend{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;max-width:380px;margin-top:32px}
+.nw-legend button{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 0;border:0;border-top:1px solid var(--line);background-color:transparent;color:var(--ink);font-size:15px;text-align:left}
+.nw-legend i{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+.nw-legend b{min-width:22px;font-size:22px;font-weight:400;color:var(--wine)}
+.nw-legend button{transition:opacity .25s,background-size .45s var(--ease),color .25s}
+.nw-legend.has-focus button:not(.is-on){opacity:.35}
+.nw-cta{margin-top:24px}
+.nw-figure{margin:0;min-width:0}
+#networkSvg{display:block;width:100%;height:auto;overflow:visible}
+#networkSvg.is-waiting{visibility:hidden}
+.nw-hub,.nw-dot{transform-box:fill-box;transform-origin:center}
+.nw-dot,.nw-spoke{transition:opacity .3s}
+#networkSvg.is-focus .nw-dot:not(.is-on),#networkSvg.is-focus .nw-spoke:not(.is-on){opacity:.14}
+@keyframes nwFlow{0%,100%{opacity:.2}50%{opacity:1}}
+.nw-flow circle{animation:nwFlow 1.6s ease-in-out infinite}
+.about .service-chips{margin:56px 0 0}
+@media(prefers-reduced-motion:reduce){.nw-flow circle{animation:none;opacity:.75}}
+@media(max-width:1020px){
+  .nw{grid-template-columns:1fr;gap:24px}
+  .nw-legend{grid-template-columns:repeat(4,1fr);max-width:none}
+  .about .service-chips{margin-top:40px}
+}
+@media(max-width:700px){
+  .nw-intro{font-size:15px}
+  .nw-legend{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- Hero: workroom card sits below the office decal ---------- */
+.hero-card{bottom:-7%}
+.hero-visual figcaption{margin-left:calc(36% + 28px)}
+@media(max-width:1190px){.hero-card{bottom:-6%}}
+@media(max-width:700px){
+  .hero-card{bottom:-9%;width:36%}
+  .hero-visual figcaption{margin-left:calc(36% + 14px);flex-direction:column;align-items:flex-start;gap:2px}
+}
+
+/* ---------- Gold hover + press on everything clickable ---------- */
+/* Tinted sweep for pills, cards and toggles */
+.header-cta,.language-toggle,.language-menu button,.button-quiet,.map-legend button,.map-motion,.copy-email,.nw-legend button,
+.material-button,.choice,.process-step summary,.approach-tab{
+  background-image:linear-gradient(90deg,#b8915f2e,#b8915f2e);background-repeat:no-repeat;background-position:0 0;background-size:0% 100%;
+  transition:background-size .45s var(--ease),background-color .2s,color .25s,border-color .25s,transform .12s,opacity .25s}
+/* Gold underline that draws in under text links */
+.text-link{background-image:linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-position:0 100%;background-size:0% 2px;
+  transition:background-size .45s var(--ease),color .25s,transform .12s}
+/* A soft band of light across filled buttons */
+.button-primary{background-image:linear-gradient(110deg,transparent 35%,#e8c99666 50%,transparent 65%);background-repeat:no-repeat;background-size:250% 100%;background-position:130% 0;
+  transition:background-position .8s var(--ease),background-color .2s,transform .12s,box-shadow .3s}
+.header-cta>span:last-child,.text-link>span:last-child,.button>span[aria-hidden]{display:inline-block;transition:transform .3s var(--ease)}
+.main-nav>a{transition:color .25s}
+.main-nav>a:after{background:var(--gold);height:2px}
+@media(hover:hover){
+  .header-cta:hover,.language-toggle:hover,.language-menu button:hover,.button-quiet:hover,.map-legend button:hover,.map-motion:hover,.copy-email:hover,.nw-legend button:hover,
+  .material-button:hover,.choice:hover,.process-step summary:hover,.approach-tab:hover{background-size:100% 100%}
+  .header-cta:hover,.language-toggle:hover,.text-link:hover,.main-nav>a:hover,.map-motion:hover{color:#94703f}
+  .button-quiet:hover,.map-legend button:hover,.copy-email:hover,.choice:hover{border-color:var(--gold)}
+  .header-cta:hover{border-color:var(--gold)}
+  .header-cta:hover>span:last-child{transform:translate(3px,-3px) scale(1.15)}
+  .text-link:hover{background-size:100% 2px}
+  .button-primary:hover{background-color:var(--wine-dark);background-image:linear-gradient(110deg,transparent 35%,#e8c99666 50%,transparent 65%);background-repeat:no-repeat;background-size:250% 100%;background-position:-30% 0;transform:translateY(-1px);box-shadow:0 12px 26px -14px #b8915fcc}
+  .button-primary:hover>span[aria-hidden]{transform:translate(2px,-2px)}
+  .footer-contact a:hover,.footer-contact .privacy-link:hover,.back-top:hover,.privacy-note .privacy-link:hover{color:#d9b07a}
+  .brand:hover img{opacity:.8}
+}
+.header-cta:active,.language-toggle:active,.language-menu button:active,.button:active,.map-legend button:active,.map-motion:active,.copy-email:active,.nw-legend button:active,
+.material-button:active,.choice:active,.process-step summary:active,.text-link:active,.back-top:active,.privacy-link:active{transform:scale(.97);transition-duration:.08s}
+.header-cta{padding-inline:10px;margin-inline:-10px}
+.brand img{transition:opacity .25s}
+@media(prefers-reduced-motion:reduce){
+  .header-cta,.language-toggle,.language-menu button,.button-quiet,.map-legend button,.map-motion,.copy-email,.nw-legend button,.material-button,.choice,.process-step summary,.text-link,.button-primary{transition:none}
+}

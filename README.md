@@ -1,5 +1,25 @@
 # TrendOffice — Revize site
 
+## Yedinci revizyon (9 Aralık 2026)
+- **01 / Ürün yelpazesi** yenilendi: eski kumaş dokusu kartı yerine 360° ürün vitrini (`showcase.js`, `v7.css`). Dört sekme (Örme, Dokuma, Triko, Denim), toplam 10 ürün. Ürün manken üzerinde kendi etrafında döner (8 açı, her 45°); sürükleyerek, ok tuşlarıyla, ileri/geri butonlarıyla veya açı göstergesindeki noktalarla çevrilebilir. Elle çevrildikten 2,5 sn sonra otomatik dönüş sürer; bölüm ekranda değilken ve “hareketi azalt” tercihinde durur.
+- Kareler `assets/360/<ürün>/000.webp … 315.webp` (960 × 1200) ve küçük görsel `thumb.webp`. Yalnızca ekrandaki ürünün kareleri yüklenir (bir ürün yaklaşık 250 KB).
+- Sekmenin altında ürün grubunun kapsamı ve öne çıkan uygulamalar (eski bölümdeki metinler) duruyor.
+- “Bu ürün grubu için brief başlatın” butonu formda ilgili ürün grubunu seçili getirir.
+- Seçki vurgusu: her grupta “Bu gruptaki diğer ürünler için · İletişime geçin” kartı ve bölüm altında “Gördükleriniz yalnızca bir seçki” şeridi.
+- Ürün adları, açıklamalar ve etiketler 6 dilde (`locales.js` → `showcase`).
+- **Üretici ağı:** “Markanız” dairesi yerine askılık etiketi (delik, ip, dikiş çizgisi, küçük barkod); hafifçe sallanır. Telefonda etiket üstte.
+- **Footer:** ticaret unvanı, Ticaret Sicil No ve açık adres. MERSİS numarası `script.js` başındaki `LEGAL.mersis` alanına yazılınca footer’da ve gizlilik metninde kendiliğinden görünür.
+- **KVKK / GDPR aydınlatma metni** genişletildi (veri sorumlusu, işlenen veriler, amaçlar, hukuki sebepler, toplama yöntemi, aktarım, saklama süresi, haklar, başvuru, çerezler). Türkçe esas; diğer 5 dilde çeviri notu var. **Yayından önce hukukçu kontrolü gerekir** (özellikle FormSubmit üzerinden yurt dışı aktarım ve 2 yıllık saklama süresi).
+- Kullanılmayan kumaş dokusu görselleri ve metin anahtarları kaldırıldı.
+
+## Altıncı revizyon (19 Ekim 2026)
+- **02 / Çalışma yaklaşımımız** bölümü yenilendi: karmaşık şema ve sekmeler yerine animasyonlu üretici ağı (`network.js`). Işık “Markanız”dan TrendOffice’e süzülür, şeritler 15 üreticiye tek tek açılır, daire iki yandan kapanır; sonra arada bir hafif ışık dolaşır. Bağlantı “akan noktalar”, merkez bej zemin üzerinde dikey logo (`assets/trendoffice-logo-stacked.png`). Lejanttaki ürün grubunun üzerine gelince ya da dokununca o üreticiler öne çıkar. Telefonda “Markanız” üstte, ağ altta olacak şekilde dikey çizilir. Hareket azaltma tercihinde animasyonsuz son hali gösterilir.
+- Hero’daki atölye kartı aşağı alındı; ofis fotoğrafındaki duvar yazısını kapatmıyor, alt yazı kartın sağına geçti.
+- Süreç bölümündeki “01 — 06” şeridi kaldırıldı.
+- Harita başlığı: “İstanbul’dan dünyanın dört bir yanındaki markalara.” (altı dilde).
+- Tıklanabilir her öğede altın hover ve basma efekti: menü, “Talep oluştur”, butonlar, metin bağlantıları, kumaş kartları, süreç adımları, harita ve form seçenekleri, dil menüsü. Dokunmatik cihazlarda hover takılı kalmaz; basma efekti çalışır.
+- Kullanılmayan eski metin anahtarları `locales.js`’ten temizlendi.
+
 ## Üçüncü revizyon (1 Ekim 2026)
 
 **Görsel ve içerik**

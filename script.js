@@ -3,7 +3,6 @@
   const COPY = window.TREND_COPY;
   const LANGUAGES = ['tr','en','de','fr','es','it'];
   const FABRIC_IDS = ['knit','woven','knitwear','denim'];
-  const FABRIC_WIDTHS = [177,170,159,158];
   const SUPPORT_IDS = ['full','matching','sampling','production','shipment'];
   const QUANTITIES = ['', '1-99','100-499','500-999','1000+','undecided'];
   const RECIPIENT = 'gfayat@trendoffice.com.tr';
@@ -17,7 +16,6 @@
   // A ?lang= link (e.g. in outreach emails) wins over the saved preference.
   const urlLang = new URLSearchParams(window.location.search).get('lang');
   if (LANGUAGES.includes(urlLang)) activeLang = urlLang;
-  let selectedFabric = 0;
   let selectedMarket = 0;
   let formStep = 0;
   let reviewedSnapshot = null;
@@ -27,6 +25,33 @@
   let mapReady = false;
   const form = $('#briefForm');
   const translate = (path) => readCopy(path, activeLang);
+  // Company details used in the footer and the privacy notice. Fill in MERSİS when it is known.
+  const LEGAL = {
+    name: 'TRENDOFİS DIŞ TİCARET VE KONFEKSİYON LTD. ŞTİ.',
+    registry: '720335-0',
+    mersis: '',
+    address: 'Nish Residence, D Blok Kat 4 D:50, Çobançeşme Mah. Sanayi Cad., 34196 Bahçelievler / İstanbul',
+    email: RECIPIENT
+  };
+  function renderLegal() {
+    const mersis = document.getElementById('footerMersis');
+    if (mersis) { mersis.hidden = !LEGAL.mersis; document.getElementById('footerMersisNo').textContent = LEGAL.mersis; }
+    const body = document.getElementById('privacyBody'), copy = translate('privacy');
+    if (!body || !copy) return;
+    const controller = [LEGAL.name, translate('footerRegistry') + ': ' + LEGAL.registry]
+      .concat(LEGAL.mersis ? [translate('footerMersis') + ': ' + LEGAL.mersis] : [])
+      .concat([LEGAL.address, LEGAL.email]).join(' · ');
+    const fill = text => text.replace('{controller}',controller).replace('{email}',LEGAL.email);
+    const nodes = [];
+    const lead = document.createElement('p'); lead.className = 'privacy-lead'; lead.textContent = copy.lead; nodes.push(lead);
+    copy.sections.forEach(section => {
+      const h = document.createElement('h4'); h.textContent = section.h; nodes.push(h);
+      section.p.forEach(text => { const p = document.createElement('p'); p.textContent = fill(text); nodes.push(p); });
+      if (section.ul.length) { const ul = document.createElement('ul'); section.ul.forEach(text => { const li = document.createElement('li'); li.textContent = fill(text); ul.append(li); }); nodes.push(ul); }
+    });
+    if (copy.langNote) { const note = document.createElement('p'); note.className = 'privacy-note-lang'; note.textContent = copy.langNote; nodes.push(note); }
+    body.replaceChildren(...nodes);
+  }
 
   function applyLanguage(lang, persist = true) {
     if (!LANGUAGES.includes(lang) || sending) return;
@@ -44,7 +69,7 @@
     $('#languageCode').textContent = lang.toUpperCase();
     $$('[data-lang]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.lang === lang)));
     $('#menuToggle').setAttribute('aria-label',translate($('#menuToggle').getAttribute('aria-expanded') === 'true' ? 'close' : 'menu'));
-    renderFabric(false);
+    renderLegal();
     renderFormStep(false);
     if (formStep === 3 && reviewedSnapshot) renderSummary();
     if (validationKey) $('#formError').textContent = translate(validationKey);
@@ -92,49 +117,10 @@
     else if ($('#mainNav').classList.contains('is-open')) closeMenu(true);
   });
 
-  function renderFabric(animate = true) {
-    const fabric = translate('fabrics')[selectedFabric];
-    $$('[data-fabric]').forEach((button,index) => {
-      button.classList.toggle('is-active',index === selectedFabric);
-      button.setAttribute('aria-pressed',String(index === selectedFabric));
-    });
-    const image = $('#fabricImage');
-    image.src = 'assets/fabric-' + FABRIC_IDS[selectedFabric] + '.webp';
-    image.width = FABRIC_WIDTHS[selectedFabric];
-    image.height = 300;
-    image.alt = translate('materialAlt').replace('{name}',fabric.name);
-    $('#swatchNumber').textContent = String(selectedFabric + 1).padStart(2,'0') + ' / 04';
-    $('#fabricName').textContent = fabric.name;
-    $('#fabricDescription').textContent = fabric.description;
-    $('#fabricDetails').replaceChildren(...fabric.details.map(detail => { const li = document.createElement('li'); li.textContent = detail; return li; }));
-    if (animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      $('#fabricDisplay').classList.remove('changing');
-      requestAnimationFrame(() => $('#fabricDisplay').classList.add('changing'));
-    }
-  }
-  function selectFabric(index) {
-    if (index === selectedFabric) return;
-    selectedFabric = index;
-    renderFabric();
-  }
-  $$('[data-fabric]').forEach((button,index,buttons) => {
-    button.addEventListener('pointerenter',event => { if (event.pointerType === 'mouse') selectFabric(index); });
-    button.addEventListener('focus',() => selectFabric(index));
-    button.addEventListener('click',() => selectFabric(index));
-    button.addEventListener('keydown',event => {
-      let next = index;
-      if (['ArrowRight','ArrowDown'].includes(event.key)) next = (index + 1) % buttons.length;
-      else if (['ArrowLeft','ArrowUp'].includes(event.key)) next = (index + buttons.length - 1) % buttons.length;
-      else if (event.key === 'Home') next = 0;
-      else if (event.key === 'End') next = buttons.length - 1;
-      else return;
-      event.preventDefault();
-      buttons[next].focus();
-    });
-  });
   $('#fabricRequest').addEventListener('click', () => {
     if (sending || submitted) return;
-    form.elements.namedItem('categories').forEach(input => { input.checked = input.value === FABRIC_IDS[selectedFabric]; });
+    const fabricId = $('#fabricRequest').dataset.fabricId || FABRIC_IDS[0];
+    form.elements.namedItem('categories').forEach(input => { input.checked = input.value === fabricId; });
     reviewedSnapshot = null;
     formStep = 0;
     clearValidation();

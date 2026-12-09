@@ -4,42 +4,6 @@
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-  // Tabs retain their selected description through the existing language switcher.
-  const tabs = Array.from(document.querySelectorAll('[data-approach]'));
-  function selectApproach(index) {
-    tabs.forEach((tab,i) => {
-      tab.setAttribute('aria-selected',String(index===i));
-      tab.tabIndex=index===i ? 0 : -1;
-    });
-    const description = $('#approachDescription');
-    description.dataset.i18n = `aboutCards.${index}.1`;
-    description.textContent = window.TREND_COPY[document.documentElement.lang].aboutCards[index][1];
-    $('#approachPanel').setAttribute('aria-labelledby',tabs[index].id);
-    $('#approachPanel').classList.remove('changing');
-    if (!reduced.matches) requestAnimationFrame(() => $('#approachPanel').classList.add('changing'));
-  }
-  tabs.forEach((tab,index) => {
-    tab.addEventListener('click',() => selectApproach(index));
-    tab.addEventListener('keydown',event => {
-      let next;
-      if (event.key==='ArrowRight') next=(index+1)%tabs.length;
-      else if (event.key==='ArrowLeft') next=(index+tabs.length-1)%tabs.length;
-      else if (event.key==='Home') next=0;
-      else if (event.key==='End') next=tabs.length-1;
-      else return;
-      event.preventDefault();selectApproach(next);tabs[next].focus();
-    });
-  });
-  if ('IntersectionObserver' in window) {
-    document.documentElement.classList.add('motion-ready');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
-      });
-    },{threshold:.15});
-    observer.observe($('#relationship'));
-  }
-
   // Activate only after the supplied artwork loads; native cursor is the fallback.
   const cursor = $('#cursorWalker');
   const trail = $('#cursorStitchLayer');

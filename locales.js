@@ -28,14 +28,8 @@ window.TREND_COPY = {
     "photoAlt": "TrendOffice’in İstanbul’daki ofisi",
     "photoCaption": "İstanbul ofisimiz.",
     "photoSub": "Bahçelievler, İstanbul",
-    "materialsKicker": "01 / Malzeme & ürün uzmanlığı",
-    "materialsTitle": "İyi bir koleksiyon, doğru dokuyla başlar.",
-    "materialsIntro": "Kadın, erkek ve aksesuar departmanlarında; dört ürün grubunda üretici ve kumaş seçimini koleksiyonunuza göre yönetiyoruz.",
     "materialHint": "Ürün grupları",
-    "materialLabel": "Doku seçkisi",
     "materialScope": "Öne çıkan uygulamalar",
-    "materialCta": "Bu kategori için görüşelim",
-    "materialAlt": "{name} için temsili kumaş dokusu",
     "fabrics": [
       {
         "name": "Örme",
@@ -79,23 +73,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Çalışma yaklaşımımız",
-    "aboutTitle": "Markanızın Türkiye’deki temas noktası.",
-    "aboutText": "Üretici ağı ile marka ekibiniz arasında; seçimden teslimata, açık iletişim ve düzenli takip.",
-    "aboutCards": [
-      [
-        "Doğru eşleşme",
-        "Ürün grubu, hedef adet, fiyat ve kalite beklentisine uygun üretici seçimi."
-      ],
-      [
-        "Tek temas noktası",
-        "Numune, revizyon, termin ve üretim aşamalarında koordineli iletişim."
-      ],
-      [
-        "Görünür ilerleme",
-        "Onayların, kalite adımlarının ve sevkiyat hazırlığının düzenli takibi."
-      ]
-    ],
-    "networkNote": "Birlikte çalıştığımız üretici ağı",
     "factoryDistribution": "7 örme · 3 dokuma · 3 triko · 2 denim",
     "processKicker": "03 / Talepten teslimata",
     "processTitle": "Her aşamada, neyi üstleniyoruz?",
@@ -169,7 +146,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Birlikte çalışmayı konuşalım",
     "mapKicker": "04 / Hizmet verdiğimiz pazarlar",
-    "mapTitle": "İstanbul’dan beş ülkedeki markalara.",
+    "mapTitle": "İstanbul’dan dünyanın dört bir yanındaki markalara.",
     "mapIntro": "Türkiye’deki üretici ağımızı Yunanistan, Birleşik Krallık, Fransa, BAE ve ABD’deki markalarla buluşturuyoruz.",
     "mapAlt": "İstanbul ile hizmet verilen pazarlar arasındaki bağlantıları gösteren harita",
     "marketNames": [
@@ -202,7 +179,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Adım",
     "optional": "İsteğe bağlı",
-    "required": "Zorunlu",
     "stepTitles": [
       "Hangi koleksiyon üzerinde çalışıyorsunuz?",
       "Nerede destek arıyorsunuz?",
@@ -264,7 +240,6 @@ window.TREND_COPY = {
     "successTitle": "Talebiniz iletildi.",
     "successText": "Paylaştığınız bilgileri değerlendirmek üzere aldık. Size e-posta adresiniz üzerinden dönüş yapacağız.",
     "errorText": "Gönderim teyidi alınamadı. Bilgileriniz korunuyor; yeniden deneyebilir veya e-posta ile devam edebilirsiniz.",
-    "retry": "Yeniden dene",
     "emailFallback": "E-posta ile devam et",
     "newRequest": "Yeni talep oluştur",
     "contactKicker": "İletişim",
@@ -274,18 +249,7 @@ window.TREND_COPY = {
     "footerLine": "2009’dan beri İstanbul merkezli global sourcing ofisi.",
     "backTop": "Yukarı dön",
     "noscript": "Talep akışı için JavaScript’i açın veya gfayat@trendoffice.com.tr adresine e-posta gönderin.",
-    "relationshipBrandLabel": "Markanız",
-    "relationshipBrandTitle": "Koleksiyonunuzun ihtiyaçları",
-    "relationshipNeeds": [
-      "Koleksiyon",
-      "Hedef adet",
-      "Kalite beklentisi"
-    ],
-    "relationshipOfficeTitle": "İstanbul’daki ekibiniz.",
-    "relationshipOfficeText": "Markanız ile üretici ağımız arasında, her detayda koordinasyon.",
-    "relationshipNetworkLabel": "Üretici ağı",
     "relationshipCta": "Süreci keşfedin",
-    "relationshipTabsLabel": "Çalışma yaklaşımımız",
     "mapMotion": "Harita animasyonu",
     "mapPause": "Hareketi durdur",
     "mapPlay": "Hareketi başlat",
@@ -305,20 +269,228 @@ window.TREND_COPY = {
       "Marka & üretici koordinasyonu"
     ],
     "privacyLink": "Gizlilik bildirimi",
-    "privacyTitle": "Gizlilik ve kişisel verilerin korunması",
-    "privacyController": "Veri sorumlusu: TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler / İstanbul",
+    "privacyTitle": "Kişisel verilerin korunması aydınlatma metni",
     "mapsLink": "Haritada aç",
     "addressCity": "34196 Bahçelievler / İstanbul",
-    "privacyText": [
-      "Talep formunda paylaştığınız marka, ad soyad, e-posta, telefon ve talep bilgileri yalnızca talebinizi değerlendirmek ve size dönüş yapmak amacıyla işlenir.",
-      "Bilgileriniz yalnızca “Paylaş” düğmesine bastığınızda, form iletim hizmeti FormSubmit (formsubmit.co) aracılığıyla gfayat@trendoffice.com.tr adresine e-posta olarak iletilir. Site, form bilgilerinizi tarayıcınızda saklamaz; yalnızca dil tercihiniz kaydedilir.",
-      "6698 sayılı KVKK ve GDPR kapsamındaki bilgi alma, düzeltme ve silme talepleriniz için gfayat@trendoffice.com.tr adresine yazabilirsiniz."
-    ],
     "clientsMore": "Gizlilik anlaşmalı diğer markalar",
     "footerRights": "Tüm hakları saklıdır.",
     "copyEmail": "Kopyala",
     "copied": "Kopyalandı",
-    "copyAria": "E-posta adresini kopyala"
+    "copyAria": "E-posta adresini kopyala",
+    "networkTitle": "Tek bağlantı,",
+    "networkEmphasis": "15 üretici.",
+    "networkIntro": "Markanız yalnızca bizimle konuşur. Biz de ürününüze uygun üreticiyi ağımızdan seçer, süreci onunla yürütürüz.",
+    "networkBrand": "Markanız",
+    "networkAlt": "Markanız tek bağlantıyla TrendOffice’e, TrendOffice ise 15 üreticiye bağlı: 7 örme, 3 dokuma, 3 triko, 2 denim.",
+    "showcase": {
+      "kicker": "01 / Ürün yelpazesi",
+      "titleA": "Dört kumaş grubu,",
+      "titleB": "her açıdan.",
+      "intro": "Örmeden denime, geliştirdiğimiz ürünlerden küçük bir seçki. Ürün kendi etrafında döner; sürükleyerek ya da oklarla siz de çevirebilirsiniz.",
+      "drag": "↔ Sürükleyerek çevirin",
+      "prev": "Önceki açı",
+      "next": "Sonraki açı",
+      "pause": "Dönmeyi durdur",
+      "play": "Döndür",
+      "angles": [
+        "Ön",
+        "Ön · sağ",
+        "Sağ yan",
+        "Arka · sağ",
+        "Arka",
+        "Arka · sol",
+        "Sol yan",
+        "Ön · sol"
+      ],
+      "pickLabel": "{cat} · seçkiden {n} ürün",
+      "moreTitle": "Bu gruptaki diğer ürünler için",
+      "moreLink": "İletişime geçin →",
+      "stageAria": "{name}, 360° görünüm. Çevirmek için sürükleyin veya ok tuşlarını kullanın.",
+      "cta": "Bu ürün grubu için brief başlatın",
+      "stripLead": "Gördükleriniz yalnızca bir seçki.",
+      "stripText": "Her kumaş grubunda farklı kalıp, kumaş ve aksesuarlarla çalışıyoruz; aradığınız ürün burada yoksa bize yazın.",
+      "stripCta": "Diğer ürünler için iletişime geçin",
+      "items": {
+        "tisort": {
+          "title": "Bordo baskılı tişört",
+          "sub": "Klasik kesim, kısa kollu tişört. Önde çerçeveli panel baskı.",
+          "tags": [
+            "Panel baskı",
+            "Bisiklet yaka",
+            "Kısa kol"
+          ]
+        },
+        "atlet": {
+          "title": "Lacivert fitilli atlet",
+          "sub": "Derin yuvarlak yakalı, vücuda oturan atlet.",
+          "tags": [
+            "Derin yaka",
+            "Slim kalıp",
+            "Biyeli kenarlar"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Klasik beyaz gömlek",
+          "sub": "Bol kalıp, uzun kollu gömlek. Oval etek, arkası daha uzun.",
+          "tags": [
+            "Oversize",
+            "Oval etek",
+            "Uzun kol"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Asimetrik düğmeli bluz",
+          "sub": "Hakim yakalı, prenses kollu bluz. Asimetrik düğme hattı.",
+          "tags": [
+            "Hakim yaka",
+            "Asimetrik kapama",
+            "Prenses kol"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Büzgülü beyaz gömlek",
+          "sub": "Önü büzgülü, bele oturan gömlek. Manşetler bağcıklı.",
+          "tags": [
+            "Büzgü detayı",
+            "Bağcıklı manşet",
+            "Bele oturan kalıp"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Gri volanlı üst",
+          "sub": "Kolsuz, bele oturan triko üst. Etekte volan.",
+          "tags": [
+            "Peplum volan",
+            "Kolsuz",
+            "Bisiklet yaka"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Bej V yaka yelek",
+          "sub": "Düğmeli, V yaka triko yelek.",
+          "tags": [
+            "V yaka",
+            "Düğmeli",
+            "Fitilli kol ağzı"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Haki midi elbise",
+          "sub": "Balon kollu, kuşaklı midi elbise. Asimetrik etek.",
+          "tags": [
+            "Midi boy",
+            "Balon kol",
+            "Kuşaklı"
+          ]
+        },
+        "denim-ceket": {
+          "title": "V yaka denim ceket",
+          "sub": "Bele oturan, V yakalı denim ceket. Kontrast dikiş, metal düğme.",
+          "tags": [
+            "Kontrast dikiş",
+            "Peplum kesim",
+            "Metal düğme"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Barrel jean",
+          "sub": "Yüksek bel, barrel kesim jean.",
+          "tags": [
+            "Yüksek bel",
+            "Barrel kesim",
+            "Tam boy"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "Ticaret Sicil No",
+    "footerMersis": "MERSİS No",
+    "privacy": {
+      "lead": "6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu olarak, kişisel verilerinizi aşağıda açıklanan çerçevede işliyoruz. Avrupa Birliği’nden bize ulaşan ziyaretçilerimiz için Genel Veri Koruma Tüzüğü (GDPR) kapsamındaki haklar da saklıdır.",
+      "sections": [
+        {
+          "h": "Veri sorumlusu",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "İşlenen kişisel veriler",
+          "p": [
+            "Talep formunda paylaştığınız ad soyad, marka veya firma adı, e-posta adresi, isteğe bağlı telefon numarası ve talep içeriği (ürün grubu, adet, hedef tarih, notlar). Bize e-posta veya telefonla doğrudan ulaştığınızda ilettiğiniz iletişim bilgileri ve yazışma içeriği."
+          ],
+          "ul": []
+        },
+        {
+          "h": "İşleme amaçları",
+          "p": [],
+          "ul": [
+            "Talebinizi değerlendirmek ve size dönüş yapmak",
+            "Ürün, numune, fiyat ve üretim süreçlerine ilişkin ön görüşmeleri yürütmek",
+            "İş ilişkisi kurulursa sözleşme süreçlerini yürütmek",
+            "Mevzuattan doğan yükümlülüklerimizi yerine getirmek"
+          ]
+        },
+        {
+          "h": "Hukuki sebepler",
+          "p": [
+            "Kişisel verileriniz KVKK md. 5/2 kapsamında; (c) bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması, (ç) hukuki yükümlülüklerimizin yerine getirilmesi ve (f) temel hak ve özgürlüklerinize zarar vermemek kaydıyla, bize iletilen iş taleplerine dönüş yapılmasındaki meşru menfaatimiz hukuki sebeplerine dayanılarak işlenir."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Toplama yöntemi",
+          "p": [
+            "Verileriniz, sitedeki talep formu, e-posta ve telefon aracılığıyla, sizin tarafınızdan iletilmesiyle elektronik ortamda toplanır. Form, siz “Paylaş” düğmesine basmadan hiçbir bilgi göndermez."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Aktarım",
+          "p": [
+            "Form içeriği, form iletim hizmeti FormSubmit (formsubmit.co) aracılığıyla e-posta olarak şirketimize ulaştırılır; bu hizmetin sunucuları yurt dışında bulunabilir. Bu aktarım yalnızca talebinizin bize iletilmesi amacıyla ve KVKK md. 9’daki şartlara uygun olarak yapılır. Verileriniz bunun dışında yalnızca hukuki yükümlülük hâlinde yetkili kamu kurumlarıyla ve iş ilişkisi kurulması hâlinde talebinizin gerektirdiği ölçüde üretici iş ortaklarımızla paylaşılabilir. Verileriniz satılmaz ve pazarlama amacıyla üçüncü kişilere verilmez."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Saklama süresi",
+          "p": [
+            "Talep yazışmaları, iş ilişkisi kurulmazsa en geç 2 yıl; iş ilişkisi kurulursa ilgili mevzuattaki saklama ve zamanaşımı süreleri boyunca saklanır. Sürenin sonunda silinir, yok edilir veya anonim hâle getirilir."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Haklarınız",
+          "p": [
+            "KVKK md. 11 uyarınca:"
+          ],
+          "ul": [
+            "Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme",
+            "İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme",
+            "Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme",
+            "Eksik veya yanlış işlenmişse düzeltilmesini, şartları oluştuğunda silinmesini veya yok edilmesini isteme ve bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini talep etme",
+            "Münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme",
+            "Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme"
+          ]
+        },
+        {
+          "h": "Başvuru",
+          "p": [
+            "Taleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ’e uygun olarak yukarıdaki adrese yazılı olarak veya {email} adresine e-posta ile iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Çerezler",
+          "p": [
+            "Bu site çerez, ziyaretçi takibi veya reklam aracı kullanmaz. Yalnızca seçtiğiniz dil tarayıcınızın yerel depolamasında saklanır; bu bilgi kişisel veri içermez ve tarayıcı ayarlarınızdan silinebilir."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": ""
+    }
   },
   "en": {
     "meta": "TrendOffice — an Istanbul-based global sourcing office since 2009. Trend-led product development, manufacturer selection, sampling, quality and shipment follow-up for jersey, woven, knitwear and denim.",
@@ -348,14 +520,8 @@ window.TREND_COPY = {
     "photoAlt": "TrendOffice’s office in Istanbul",
     "photoCaption": "Our Istanbul office.",
     "photoSub": "Bahçelievler, Istanbul",
-    "materialsKicker": "01 / Material & product expertise",
-    "materialsTitle": "A good collection starts with the right texture.",
-    "materialsIntro": "Across womenswear, menswear and accessories, we manage manufacturer and fabric selection in four product groups around your collection.",
     "materialHint": "Product groups",
-    "materialLabel": "Texture selection",
     "materialScope": "Specialist techniques",
-    "materialCta": "Discuss this category",
-    "materialAlt": "Illustrative fabric texture for {name}",
     "fabrics": [
       {
         "name": "Jersey",
@@ -399,23 +565,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Our approach",
-    "aboutTitle": "Your brand’s point of contact in Türkiye.",
-    "aboutText": "Between your brand team and our manufacturing network: clear communication and consistent follow-up, from selection to delivery.",
-    "aboutCards": [
-      [
-        "The right match",
-        "Manufacturer selection according to product group, quantity, price and quality expectations."
-      ],
-      [
-        "One point of contact",
-        "Coordinated communication throughout sampling, revisions, scheduling and production."
-      ],
-      [
-        "Visible progress",
-        "Regular follow-up on approvals, quality steps and shipment preparation."
-      ]
-    ],
-    "networkNote": "Our manufacturing partner network",
     "factoryDistribution": "7 jersey · 3 woven · 3 knitwear · 2 denim",
     "processKicker": "03 / From brief to delivery",
     "processTitle": "What do we handle at each stage?",
@@ -489,7 +638,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Let’s talk about working together",
     "mapKicker": "04 / The markets we serve",
-    "mapTitle": "From Istanbul to brands in five countries.",
+    "mapTitle": "From Istanbul to brands around the world.",
     "mapIntro": "We connect our manufacturing network in Türkiye with brands in Greece, the United Kingdom, France, the UAE and the United States.",
     "mapAlt": "Map of connections between Istanbul and the markets we serve",
     "marketNames": [
@@ -522,7 +671,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Step",
     "optional": "Optional",
-    "required": "Required",
     "stepTitles": [
       "What collection are you working on?",
       "Where do you need support?",
@@ -584,7 +732,6 @@ window.TREND_COPY = {
     "successTitle": "Your request has been submitted.",
     "successText": "We have received your details for review. We will get back to you at your email address.",
     "errorText": "We could not confirm submission. Your details are still here; try again or continue by email.",
-    "retry": "Try again",
     "emailFallback": "Continue by email",
     "newRequest": "Start a new request",
     "contactKicker": "Contact",
@@ -594,18 +741,7 @@ window.TREND_COPY = {
     "footerLine": "An Istanbul-based global sourcing office since 2009.",
     "backTop": "Back to top",
     "noscript": "Enable JavaScript to use the brief or email gfayat@trendoffice.com.tr.",
-    "relationshipBrandLabel": "Your brand",
-    "relationshipBrandTitle": "Your collection’s needs",
-    "relationshipNeeds": [
-      "Collection",
-      "Target quantity",
-      "Quality expectations"
-    ],
-    "relationshipOfficeTitle": "Your team in Istanbul.",
-    "relationshipOfficeText": "Coordinating every detail between your brand and our manufacturer network.",
-    "relationshipNetworkLabel": "Manufacturer network",
     "relationshipCta": "Explore the process",
-    "relationshipTabsLabel": "Our working approach",
     "mapMotion": "Map animation",
     "mapPause": "Pause motion",
     "mapPlay": "Play motion",
@@ -625,20 +761,228 @@ window.TREND_COPY = {
       "Customer & supplier coordination"
     ],
     "privacyLink": "Privacy notice",
-    "privacyTitle": "Privacy and personal data",
-    "privacyController": "Data controller: TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler, Istanbul, Türkiye",
+    "privacyTitle": "Privacy notice",
     "mapsLink": "Open in Maps",
     "addressCity": "34196 Bahçelievler, Istanbul, Türkiye",
-    "privacyText": [
-      "The brand, name, email, phone and request details you share in the request form are processed only to review your request and reply to you.",
-      "Your information is sent only when you press “Share”, by email to gfayat@trendoffice.com.tr via the form delivery service FormSubmit (formsubmit.co). The site does not store your form data in your browser; only your language preference is saved.",
-      "To access, correct or delete your data under the GDPR and the Turkish data protection law (KVKK), write to gfayat@trendoffice.com.tr."
-    ],
     "clientsMore": "More brands under NDA",
     "footerRights": "All rights reserved.",
     "copyEmail": "Copy",
     "copied": "Copied",
-    "copyAria": "Copy email address"
+    "copyAria": "Copy email address",
+    "networkTitle": "One connection,",
+    "networkEmphasis": "15 manufacturers.",
+    "networkIntro": "Your brand talks only to us. We choose the right manufacturer for your product from our network and run the process with them.",
+    "networkBrand": "Your brand",
+    "networkAlt": "Your brand connects to TrendOffice through a single link; TrendOffice connects to 15 manufacturers: 7 jersey, 3 woven, 3 knitwear, 2 denim.",
+    "showcase": {
+      "kicker": "01 / Product range",
+      "titleA": "Four fabric groups,",
+      "titleB": "from every angle.",
+      "intro": "A small selection of pieces we have developed, from jersey to denim. Each piece turns on its own; drag it or use the arrows to turn it yourself.",
+      "drag": "↔ Drag to turn",
+      "prev": "Previous angle",
+      "next": "Next angle",
+      "pause": "Stop turning",
+      "play": "Turn",
+      "angles": [
+        "Front",
+        "Front · right",
+        "Right side",
+        "Back · right",
+        "Back",
+        "Back · left",
+        "Left side",
+        "Front · left"
+      ],
+      "pickLabel": "{cat} · {n} pieces from the selection",
+      "moreTitle": "For other pieces in this group",
+      "moreLink": "Get in touch →",
+      "stageAria": "{name}, 360° view. Drag or use the arrow keys to turn it.",
+      "cta": "Start a brief for this product group",
+      "stripLead": "What you see is only a selection.",
+      "stripText": "We work with many other cuts, fabrics and trims in every fabric group; if the piece you are looking for isn’t here, write to us.",
+      "stripCta": "Contact us about other products",
+      "items": {
+        "tisort": {
+          "title": "Burgundy printed T-shirt",
+          "sub": "Classic-fit, short-sleeved T-shirt with a framed panel print on the front.",
+          "tags": [
+            "Panel print",
+            "Crew neck",
+            "Short sleeves"
+          ]
+        },
+        "atlet": {
+          "title": "Navy ribbed tank top",
+          "sub": "Close-fitting tank with a deep scoop neck.",
+          "tags": [
+            "Deep scoop neck",
+            "Slim fit",
+            "Bound edges"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Classic white shirt",
+          "sub": "Relaxed long-sleeved shirt with a curved hem, longer at the back.",
+          "tags": [
+            "Oversized",
+            "Curved hem",
+            "Long sleeves"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Asymmetric button blouse",
+          "sub": "Stand-collar blouse with puff sleeves and an asymmetric button line.",
+          "tags": [
+            "Stand collar",
+            "Asymmetric fastening",
+            "Puff sleeves"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Ruched white shirt",
+          "sub": "Fitted shirt with ruching at the front and tie cuffs.",
+          "tags": [
+            "Ruched front",
+            "Tie cuffs",
+            "Fitted"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Grey peplum top",
+          "sub": "Sleeveless, fitted knit top with a peplum hem.",
+          "tags": [
+            "Peplum",
+            "Sleeveless",
+            "Crew neck"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Beige V-neck vest",
+          "sub": "Buttoned knit vest with a V-neck.",
+          "tags": [
+            "V-neck",
+            "Buttoned",
+            "Ribbed armholes"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Khaki midi dress",
+          "sub": "Belted midi dress with balloon sleeves and an asymmetric skirt.",
+          "tags": [
+            "Midi length",
+            "Balloon sleeves",
+            "Belted"
+          ]
+        },
+        "denim-ceket": {
+          "title": "V-neck denim jacket",
+          "sub": "Fitted V-neck denim jacket with contrast stitching and metal buttons.",
+          "tags": [
+            "Contrast stitching",
+            "Peplum cut",
+            "Metal buttons"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Barrel jeans",
+          "sub": "High-rise jeans with a barrel leg.",
+          "tags": [
+            "High rise",
+            "Barrel leg",
+            "Full length"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "Trade Registry No.",
+    "footerMersis": "MERSİS No.",
+    "privacy": {
+      "lead": "As data controller under Turkish Law No. 6698 on the Protection of Personal Data (KVKK), we process your personal data as described below. Visitors who contact us from the European Union also keep their rights under the General Data Protection Regulation (GDPR).",
+      "sections": [
+        {
+          "h": "Data controller",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "Personal data we process",
+          "p": [
+            "The name, brand or company name, email address, optional phone number and request details (product group, quantity, target date, notes) you share in the request form. When you contact us directly by email or phone, the contact details and correspondence you send us."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Purposes",
+          "p": [],
+          "ul": [
+            "To review your request and reply to you",
+            "To hold preliminary discussions on products, samples, pricing and production",
+            "To manage contract processes if we start working together",
+            "To meet our legal obligations"
+          ]
+        },
+        {
+          "h": "Legal grounds",
+          "p": [
+            "We process your data under Article 5(2) KVKK on the grounds that it is (c) directly related to entering into or performing a contract, (ç) necessary to meet our legal obligations, and (f) necessary for our legitimate interest in replying to business enquiries, provided this does not harm your fundamental rights and freedoms. For visitors in the EU, the corresponding GDPR grounds are Article 6(1)(b), (c) and (f)."
+          ],
+          "ul": []
+        },
+        {
+          "h": "How we collect it",
+          "p": [
+            "Your data is collected electronically when you send it to us through the request form, by email or by phone. The form sends nothing until you press “Share”."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Transfers",
+          "p": [
+            "The form content is delivered to us by email through the form delivery service FormSubmit (formsubmit.co), whose servers may be located outside Türkiye. This transfer is made only to deliver your request to us and in line with Article 9 KVKK. Otherwise, your data may only be shared with authorised public bodies where the law requires it and, if we start working together, with our manufacturing partners to the extent your request needs. We never sell your data or pass it to third parties for marketing."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Retention",
+          "p": [
+            "Request correspondence is kept for at most 2 years if no business relationship follows, or for the retention and limitation periods set by law if it does. It is then deleted, destroyed or anonymised."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "Under Article 11 KVKK (and Articles 15–21 GDPR for EU visitors), you may:"
+          ],
+          "ul": [
+            "Learn whether your personal data is processed and request information about it",
+            "Learn the purpose of processing and whether data is used accordingly",
+            "Know the third parties to whom data is transferred in Türkiye or abroad",
+            "Ask for incomplete or incorrect data to be corrected, for data to be deleted or destroyed where the conditions are met, and for these steps to be notified to third parties who received it",
+            "Object to a result against you that arises solely from automated analysis",
+            "Claim compensation for damage caused by unlawful processing"
+          ]
+        },
+        {
+          "h": "How to apply",
+          "p": [
+            "You can send your request in writing to the address above or by email to {email}. We will respond free of charge within 30 days at the latest."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "This site uses no cookies, visitor tracking or advertising tools. Only your chosen language is kept in your browser’s local storage; it contains no personal data and can be cleared in your browser settings."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": "This is a translation; the Turkish version of this notice prevails."
+    }
   },
   "de": {
     "meta": "TrendOffice — globales Sourcing-Büro in Istanbul seit 2009. Trendorientierte Produktentwicklung, Herstellerauswahl, Musterung, Qualität und Versand für Jersey, Webware, Strick und Denim.",
@@ -668,14 +1012,8 @@ window.TREND_COPY = {
     "photoAlt": "Das TrendOffice-Büro in Istanbul",
     "photoCaption": "Unser Büro in Istanbul.",
     "photoSub": "Bahçelievler, Istanbul",
-    "materialsKicker": "01 / Material- & Produktexpertise",
-    "materialsTitle": "Eine gute Kollektion beginnt mit dem richtigen Stoff.",
-    "materialsIntro": "Für Damen, Herren und Accessoires steuern wir in vier Produktgruppen die Hersteller- und Stoffauswahl passend zu Ihrer Kollektion.",
     "materialHint": "Produktgruppen",
-    "materialLabel": "Stoffauswahl",
     "materialScope": "Unsere Schwerpunkte",
-    "materialCta": "Diese Kategorie besprechen",
-    "materialAlt": "Beispielhafte Stoffstruktur für {name}",
     "fabrics": [
       {
         "name": "Jersey",
@@ -719,23 +1057,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Unser Ansatz",
-    "aboutTitle": "Der Ansprechpartner Ihrer Marke in der Türkei.",
-    "aboutText": "Zwischen Ihrem Markenteam und unserem Herstellernetzwerk: klare Kommunikation und verlässliche Begleitung von der Auswahl bis zur Lieferung.",
-    "aboutCards": [
-      [
-        "Passende Auswahl",
-        "Herstellerauswahl nach Produktgruppe, Menge, Preis und Qualitätsanforderungen."
-      ],
-      [
-        "Ein Ansprechpartner",
-        "Abgestimmte Kommunikation bei Mustern, Änderungen, Terminen und Produktion."
-      ],
-      [
-        "Sichtbarer Fortschritt",
-        "Regelmäßige Nachverfolgung von Freigaben, Qualitätsschritten und Versandvorbereitung."
-      ]
-    ],
-    "networkNote": "Unser Netzwerk an Produktionspartnern",
     "factoryDistribution": "7 Jersey · 3 Webware · 3 Strick · 2 Denim",
     "processKicker": "03 / Von der Anfrage bis zur Lieferung",
     "processTitle": "Was übernehmen wir in jeder Phase?",
@@ -809,7 +1130,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Über eine Zusammenarbeit sprechen",
     "mapKicker": "04 / Unsere Märkte",
-    "mapTitle": "Von Istanbul zu Marken in fünf Ländern.",
+    "mapTitle": "Von Istanbul zu Marken in aller Welt.",
     "mapIntro": "Wir verbinden unser Herstellernetzwerk in der Türkei mit Marken in Griechenland, dem Vereinigten Königreich, Frankreich, den VAE und den USA.",
     "mapAlt": "Karte der Verbindungen zwischen Istanbul und unseren Märkten",
     "marketNames": [
@@ -842,7 +1163,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Schritt",
     "optional": "Optional",
-    "required": "Pflichtfeld",
     "stepTitles": [
       "An welcher Kollektion arbeiten Sie?",
       "Wo benötigen Sie Unterstützung?",
@@ -904,7 +1224,6 @@ window.TREND_COPY = {
     "successTitle": "Ihre Anfrage wurde übermittelt.",
     "successText": "Wir haben Ihre Angaben zur Prüfung erhalten und melden uns per E-Mail bei Ihnen.",
     "errorText": "Der Versand konnte nicht bestätigt werden. Ihre Angaben bleiben erhalten. Versuchen Sie es erneut oder fahren Sie per E-Mail fort.",
-    "retry": "Erneut versuchen",
     "emailFallback": "Per E-Mail fortfahren",
     "newRequest": "Neue Anfrage starten",
     "contactKicker": "Kontakt",
@@ -914,18 +1233,7 @@ window.TREND_COPY = {
     "footerLine": "Globales Sourcing-Büro in Istanbul seit 2009.",
     "backTop": "Nach oben",
     "noscript": "Aktivieren Sie JavaScript für die Anfrage oder schreiben Sie an gfayat@trendoffice.com.tr.",
-    "relationshipBrandLabel": "Ihre Marke",
-    "relationshipBrandTitle": "Was Ihre Kollektion braucht",
-    "relationshipNeeds": [
-      "Kollektion",
-      "Geplante Stückzahl",
-      "Qualitätsanspruch"
-    ],
-    "relationshipOfficeTitle": "Ihr Team in Istanbul.",
-    "relationshipOfficeText": "Wir koordinieren jedes Detail zwischen Ihrer Marke und unserem Herstellernetzwerk.",
-    "relationshipNetworkLabel": "Herstellernetzwerk",
     "relationshipCta": "Den Ablauf entdecken",
-    "relationshipTabsLabel": "Unsere Arbeitsweise",
     "mapMotion": "Kartenanimation",
     "mapPause": "Animation pausieren",
     "mapPlay": "Animation starten",
@@ -945,20 +1253,228 @@ window.TREND_COPY = {
       "Kunden- & Lieferantenkoordination"
     ],
     "privacyLink": "Datenschutzhinweis",
-    "privacyTitle": "Datenschutz und personenbezogene Daten",
-    "privacyController": "Verantwortlicher: TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler, Istanbul, Türkei",
+    "privacyTitle": "Datenschutzhinweis",
     "mapsLink": "In Karten öffnen",
     "addressCity": "34196 Bahçelievler, Istanbul, Türkei",
-    "privacyText": [
-      "Die im Anfrageformular angegebenen Daten (Marke, Name, E-Mail, Telefon und Anfragedetails) werden ausschließlich zur Bearbeitung Ihrer Anfrage und zur Kontaktaufnahme verarbeitet.",
-      "Ihre Angaben werden erst übermittelt, wenn Sie auf „Senden“ klicken – per E-Mail an gfayat@trendoffice.com.tr über den Formulardienst FormSubmit (formsubmit.co). Die Website speichert Ihre Formulardaten nicht im Browser; gespeichert wird nur Ihre Spracheinstellung.",
-      "Für Auskunft, Berichtigung oder Löschung Ihrer Daten nach DSGVO und dem türkischen Datenschutzgesetz (KVKK) schreiben Sie an gfayat@trendoffice.com.tr."
-    ],
     "clientsMore": "Weitere Marken unter NDA",
     "footerRights": "Alle Rechte vorbehalten.",
     "copyEmail": "Kopieren",
     "copied": "Kopiert",
-    "copyAria": "E-Mail-Adresse kopieren"
+    "copyAria": "E-Mail-Adresse kopieren",
+    "networkTitle": "Eine Verbindung,",
+    "networkEmphasis": "15 Hersteller.",
+    "networkIntro": "Ihre Marke spricht nur mit uns. Wir wählen aus unserem Netzwerk den passenden Hersteller für Ihr Produkt und steuern den Prozess mit ihm.",
+    "networkBrand": "Ihre Marke",
+    "networkAlt": "Ihre Marke ist über eine einzige Verbindung mit TrendOffice verbunden; TrendOffice mit 15 Herstellern: 7 Jersey, 3 Webware, 3 Strick, 2 Denim.",
+    "showcase": {
+      "kicker": "01 / Produktspektrum",
+      "titleA": "Vier Stoffgruppen,",
+      "titleB": "aus jedem Blickwinkel.",
+      "intro": "Eine kleine Auswahl der Teile, die wir entwickelt haben – von Jersey bis Denim. Jedes Teil dreht sich von selbst; ziehen Sie es oder nutzen Sie die Pfeile, um es selbst zu drehen.",
+      "drag": "↔ Zum Drehen ziehen",
+      "prev": "Vorheriger Blickwinkel",
+      "next": "Nächster Blickwinkel",
+      "pause": "Drehung anhalten",
+      "play": "Drehen",
+      "angles": [
+        "Vorne",
+        "Vorne · rechts",
+        "Rechte Seite",
+        "Hinten · rechts",
+        "Hinten",
+        "Hinten · links",
+        "Linke Seite",
+        "Vorne · links"
+      ],
+      "pickLabel": "{cat} · {n} Teile aus der Auswahl",
+      "moreTitle": "Für weitere Teile dieser Gruppe",
+      "moreLink": "Kontakt aufnehmen →",
+      "stageAria": "{name}, 360°-Ansicht. Zum Drehen ziehen oder die Pfeiltasten nutzen.",
+      "cta": "Briefing für diese Produktgruppe starten",
+      "stripLead": "Was Sie hier sehen, ist nur eine Auswahl.",
+      "stripText": "In jeder Stoffgruppe arbeiten wir mit vielen weiteren Schnitten, Stoffen und Zutaten; ist Ihr gesuchtes Teil nicht dabei, schreiben Sie uns.",
+      "stripCta": "Zu weiteren Produkten anfragen",
+      "items": {
+        "tisort": {
+          "title": "Bordeauxrotes Print-T-Shirt",
+          "sub": "Kurzärmeliges T-Shirt in klassischer Passform mit gerahmtem Panel-Print vorne.",
+          "tags": [
+            "Panel-Print",
+            "Rundhals",
+            "Kurzarm"
+          ]
+        },
+        "atlet": {
+          "title": "Navy Ripp-Tanktop",
+          "sub": "Figurnahes Tanktop mit tiefem Rundausschnitt.",
+          "tags": [
+            "Tiefer Ausschnitt",
+            "Slim Fit",
+            "Eingefasste Kanten"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Klassisches weißes Hemd",
+          "sub": "Weit geschnittenes Langarmhemd mit abgerundetem Saum, hinten länger.",
+          "tags": [
+            "Oversized",
+            "Abgerundeter Saum",
+            "Langarm"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Bluse mit asymmetrischer Knopfleiste",
+          "sub": "Bluse mit Stehkragen, Puffärmeln und asymmetrischer Knopfleiste.",
+          "tags": [
+            "Stehkragen",
+            "Asymmetrischer Verschluss",
+            "Puffärmel"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Weißes Hemd mit Raffung",
+          "sub": "Tailliertes Hemd mit Raffung vorne und Bindemanschetten.",
+          "tags": [
+            "Raffung vorne",
+            "Bindemanschetten",
+            "Tailliert"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Graues Schößchen-Top",
+          "sub": "Ärmelloses, tailliertes Strick-Top mit Schößchen.",
+          "tags": [
+            "Schößchen",
+            "Ärmellos",
+            "Rundhals"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Beige Strickweste mit V-Ausschnitt",
+          "sub": "Geknöpfte Strickweste mit V-Ausschnitt.",
+          "tags": [
+            "V-Ausschnitt",
+            "Geknöpft",
+            "Gerippte Armausschnitte"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Khakifarbenes Midikleid",
+          "sub": "Midikleid mit Ballonärmeln, Gürtel und asymmetrischem Rock.",
+          "tags": [
+            "Midilänge",
+            "Ballonärmel",
+            "Mit Gürtel"
+          ]
+        },
+        "denim-ceket": {
+          "title": "Denimjacke mit V-Ausschnitt",
+          "sub": "Taillierte Denimjacke mit V-Ausschnitt, Kontrastnähten und Metallknöpfen.",
+          "tags": [
+            "Kontrastnähte",
+            "Schößchenschnitt",
+            "Metallknöpfe"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Barrel-Jeans",
+          "sub": "Jeans mit hoher Leibhöhe und Barrel-Bein.",
+          "tags": [
+            "High Waist",
+            "Barrel-Bein",
+            "Volle Länge"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "Handelsregister-Nr.",
+    "footerMersis": "MERSİS-Nr.",
+    "privacy": {
+      "lead": "Als Verantwortlicher im Sinne des türkischen Datenschutzgesetzes Nr. 6698 (KVKK) verarbeiten wir Ihre personenbezogenen Daten wie nachstehend beschrieben. Besucher, die uns aus der Europäischen Union kontaktieren, behalten zudem ihre Rechte nach der Datenschutz-Grundverordnung (DSGVO).",
+      "sections": [
+        {
+          "h": "Verantwortlicher",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "Verarbeitete Daten",
+          "p": [
+            "Name, Marken- oder Firmenname, E-Mail-Adresse, optionale Telefonnummer und Angaben zur Anfrage (Produktgruppe, Menge, Wunschtermin, Anmerkungen), die Sie im Anfrageformular angeben. Wenn Sie uns direkt per E-Mail oder Telefon kontaktieren, die übermittelten Kontaktdaten und Korrespondenz."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Zwecke",
+          "p": [],
+          "ul": [
+            "Prüfung Ihrer Anfrage und Antwort an Sie",
+            "Vorgespräche zu Produkten, Mustern, Preisen und Produktion",
+            "Abwicklung von Verträgen, falls eine Zusammenarbeit entsteht",
+            "Erfüllung unserer gesetzlichen Pflichten"
+          ]
+        },
+        {
+          "h": "Rechtsgrundlagen",
+          "p": [
+            "Wir verarbeiten Ihre Daten nach Art. 5 Abs. 2 KVKK, weil dies (c) unmittelbar mit dem Abschluss oder der Erfüllung eines Vertrags zusammenhängt, (ç) zur Erfüllung gesetzlicher Pflichten erforderlich ist und (f) unserem berechtigten Interesse an der Beantwortung geschäftlicher Anfragen dient, sofern Ihre Grundrechte und -freiheiten nicht beeinträchtigt werden. Für Besucher aus der EU entspricht dies Art. 6 Abs. 1 lit. b, c und f DSGVO."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Erhebung",
+          "p": [
+            "Ihre Daten werden elektronisch erhoben, wenn Sie sie uns über das Anfrageformular, per E-Mail oder Telefon übermitteln. Das Formular sendet nichts, bevor Sie auf „Teilen“ klicken."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Übermittlung",
+          "p": [
+            "Der Formularinhalt wird uns über den Formular-Dienst FormSubmit (formsubmit.co) per E-Mail zugestellt; dessen Server können sich außerhalb der Türkei befinden. Diese Übermittlung erfolgt nur, um Ihre Anfrage an uns zu leiten, und im Einklang mit Art. 9 KVKK. Darüber hinaus werden Ihre Daten nur bei gesetzlicher Verpflichtung an zuständige Behörden und, im Fall einer Zusammenarbeit, im erforderlichen Umfang an unsere Produktionspartner weitergegeben. Wir verkaufen Ihre Daten nicht und geben sie nicht zu Werbezwecken an Dritte weiter."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Speicherdauer",
+          "p": [
+            "Anfragekorrespondenz wird höchstens 2 Jahre gespeichert, wenn keine Geschäftsbeziehung entsteht, andernfalls für die gesetzlichen Aufbewahrungs- und Verjährungsfristen. Danach wird sie gelöscht, vernichtet oder anonymisiert."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Ihre Rechte",
+          "p": [
+            "Nach Art. 11 KVKK (und Art. 15–21 DSGVO für Besucher aus der EU) können Sie:"
+          ],
+          "ul": [
+            "erfahren, ob Ihre Daten verarbeitet werden, und Auskunft darüber verlangen",
+            "den Zweck der Verarbeitung erfahren und ob die Daten entsprechend verwendet werden",
+            "die Dritten im In- oder Ausland kennen, an die Daten übermittelt werden",
+            "die Berichtigung unvollständiger oder unrichtiger Daten, bei Vorliegen der Voraussetzungen deren Löschung oder Vernichtung sowie die Mitteilung dieser Schritte an Empfänger verlangen",
+            "einem Ergebnis widersprechen, das ausschließlich auf automatisierter Auswertung beruht und Ihnen nachteilig ist",
+            "Ersatz eines durch rechtswidrige Verarbeitung entstandenen Schadens verlangen"
+          ]
+        },
+        {
+          "h": "Antragstellung",
+          "p": [
+            "Ihren Antrag können Sie schriftlich an die obige Adresse oder per E-Mail an {email} richten. Wir antworten kostenlos innerhalb von höchstens 30 Tagen."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Diese Website verwendet keine Cookies, kein Besucher-Tracking und keine Werbewerkzeuge. Nur die gewählte Sprache wird im lokalen Speicher Ihres Browsers abgelegt; sie enthält keine personenbezogenen Daten und kann in den Browsereinstellungen gelöscht werden."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": "Dies ist eine Übersetzung; maßgeblich ist die türkische Fassung."
+    }
   },
   "fr": {
     "meta": "TrendOffice — bureau de sourcing international basé à Istanbul depuis 2009. Développement produit guidé par les tendances, sélection des fabricants, échantillons, qualité et expédition pour le jersey, le chaîne et trame, la maille et le denim.",
@@ -988,14 +1504,8 @@ window.TREND_COPY = {
     "photoAlt": "Le bureau de TrendOffice à Istanbul",
     "photoCaption": "Notre bureau d’Istanbul.",
     "photoSub": "Bahçelievler, Istanbul",
-    "materialsKicker": "01 / Expertise matières & produits",
-    "materialsTitle": "Une belle collection commence par la bonne matière.",
-    "materialsIntro": "En femme, homme et accessoires, nous gérons la sélection des fabricants et des tissus dans quatre catégories, selon votre collection.",
     "materialHint": "Catégories de produits",
-    "materialLabel": "Sélection de textures",
     "materialScope": "Savoir-faire clés",
-    "materialCta": "Parlons de cette catégorie",
-    "materialAlt": "Texture de tissu illustrative pour {name}",
     "fabrics": [
       {
         "name": "Jersey",
@@ -1039,23 +1549,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Notre approche",
-    "aboutTitle": "Le point de contact de votre marque en Turquie.",
-    "aboutText": "Entre votre équipe et notre réseau de fabricants : une communication claire et un suivi régulier, de la sélection à la livraison.",
-    "aboutCards": [
-      [
-        "Le bon partenaire",
-        "Sélection du fabricant selon la catégorie, la quantité, le prix et la qualité attendus."
-      ],
-      [
-        "Un interlocuteur unique",
-        "Communication coordonnée pour les échantillons, révisions, délais et étapes de production."
-      ],
-      [
-        "Un avancement visible",
-        "Suivi régulier des validations, des contrôles qualité et de la préparation des expéditions."
-      ]
-    ],
-    "networkNote": "Notre réseau de partenaires de production",
     "factoryDistribution": "7 jersey · 3 chaîne et trame · 3 maille · 2 denim",
     "processKicker": "03 / Du brief à la livraison",
     "processTitle": "Que prenons-nous en charge à chaque étape ?",
@@ -1129,7 +1622,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Parlons d’une collaboration",
     "mapKicker": "04 / Les marchés que nous servons",
-    "mapTitle": "D’Istanbul aux marques de cinq pays.",
+    "mapTitle": "D’Istanbul aux marques du monde entier.",
     "mapIntro": "Nous relions notre réseau de fabricants en Turquie aux marques en Grèce, au Royaume-Uni, en France, aux Émirats arabes unis et aux États-Unis.",
     "mapAlt": "Carte des liens entre Istanbul et les marchés que nous servons",
     "marketNames": [
@@ -1162,7 +1655,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Étape",
     "optional": "Facultatif",
-    "required": "Obligatoire",
     "stepTitles": [
       "Sur quelle collection travaillez-vous ?",
       "Quel accompagnement recherchez-vous ?",
@@ -1224,7 +1716,6 @@ window.TREND_COPY = {
     "successTitle": "Votre demande a été transmise.",
     "successText": "Nous avons reçu vos informations pour étude et vous répondrons par e-mail.",
     "errorText": "L’envoi n’a pas pu être confirmé. Vos informations sont conservées à l’écran ; réessayez ou continuez par e-mail.",
-    "retry": "Réessayer",
     "emailFallback": "Continuer par e-mail",
     "newRequest": "Créer une nouvelle demande",
     "contactKicker": "Contact",
@@ -1234,18 +1725,7 @@ window.TREND_COPY = {
     "footerLine": "Bureau de sourcing international basé à Istanbul depuis 2009.",
     "backTop": "Retour en haut",
     "noscript": "Activez JavaScript pour utiliser le formulaire ou écrivez à gfayat@trendoffice.com.tr.",
-    "relationshipBrandLabel": "Votre marque",
-    "relationshipBrandTitle": "Les besoins de votre collection",
-    "relationshipNeeds": [
-      "Collection",
-      "Quantité souhaitée",
-      "Exigences de qualité"
-    ],
-    "relationshipOfficeTitle": "Votre équipe à Istanbul.",
-    "relationshipOfficeText": "Chaque détail coordonné entre votre marque et notre réseau de fabricants.",
-    "relationshipNetworkLabel": "Réseau de fabricants",
     "relationshipCta": "Découvrir le processus",
-    "relationshipTabsLabel": "Notre méthode de travail",
     "mapMotion": "Animation de la carte",
     "mapPause": "Mettre en pause",
     "mapPlay": "Lancer l’animation",
@@ -1265,20 +1745,228 @@ window.TREND_COPY = {
       "Coordination clients & fournisseurs"
     ],
     "privacyLink": "Avis de confidentialité",
-    "privacyTitle": "Confidentialité et données personnelles",
-    "privacyController": "Responsable du traitement : TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler, Istanbul, Turquie",
+    "privacyTitle": "Avis de confidentialité",
     "mapsLink": "Ouvrir dans Maps",
     "addressCity": "34196 Bahçelievler, Istanbul, Turquie",
-    "privacyText": [
-      "Les informations que vous partagez dans le formulaire (marque, nom, e-mail, téléphone et détails de la demande) sont traitées uniquement pour étudier votre demande et vous répondre.",
-      "Elles ne sont envoyées que lorsque vous cliquez sur « Partager », par e-mail à gfayat@trendoffice.com.tr via le service d’envoi de formulaires FormSubmit (formsubmit.co). Le site ne conserve pas vos données de formulaire dans votre navigateur ; seule votre préférence de langue est enregistrée.",
-      "Pour accéder à vos données, les rectifier ou les supprimer au titre du RGPD et de la loi turque sur la protection des données (KVKK), écrivez à gfayat@trendoffice.com.tr."
-    ],
     "clientsMore": "Autres marques sous NDA",
     "footerRights": "Tous droits réservés.",
     "copyEmail": "Copier",
     "copied": "Copié",
-    "copyAria": "Copier l’adresse e-mail"
+    "copyAria": "Copier l’adresse e-mail",
+    "networkTitle": "Un seul lien,",
+    "networkEmphasis": "15 fabricants.",
+    "networkIntro": "Votre marque ne parle qu’à nous. Nous choisissons dans notre réseau le fabricant adapté à votre produit et pilotons le processus avec lui.",
+    "networkBrand": "Votre marque",
+    "networkAlt": "Votre marque est reliée à TrendOffice par un seul lien ; TrendOffice est relié à 15 fabricants : 7 jersey, 3 chaîne et trame, 3 maille, 2 denim.",
+    "showcase": {
+      "kicker": "01 / Gamme de produits",
+      "titleA": "Quatre familles de tissus,",
+      "titleB": "sous tous les angles.",
+      "intro": "Une petite sélection des pièces que nous avons développées, du jersey au denim. Chaque pièce tourne d’elle-même ; faites-la glisser ou utilisez les flèches pour la tourner vous-même.",
+      "drag": "↔ Faites glisser pour tourner",
+      "prev": "Angle précédent",
+      "next": "Angle suivant",
+      "pause": "Arrêter la rotation",
+      "play": "Faire tourner",
+      "angles": [
+        "Face",
+        "Avant · droite",
+        "Côté droit",
+        "Arrière · droite",
+        "Dos",
+        "Arrière · gauche",
+        "Côté gauche",
+        "Avant · gauche"
+      ],
+      "pickLabel": "{cat} · {n} pièces de la sélection",
+      "moreTitle": "Pour d’autres pièces de cette famille",
+      "moreLink": "Contactez-nous →",
+      "stageAria": "{name}, vue à 360°. Faites glisser ou utilisez les flèches du clavier pour la tourner.",
+      "cta": "Lancer un brief pour cette famille",
+      "stripLead": "Ce que vous voyez n’est qu’une sélection.",
+      "stripText": "Dans chaque famille, nous travaillons avec de nombreuses autres coupes, matières et fournitures ; si la pièce que vous cherchez n’y figure pas, écrivez-nous.",
+      "stripCta": "Nous contacter pour d’autres produits",
+      "items": {
+        "tisort": {
+          "title": "T-shirt imprimé bordeaux",
+          "sub": "T-shirt à manches courtes, coupe classique, avec un imprimé encadré sur le devant.",
+          "tags": [
+            "Imprimé placé",
+            "Col rond",
+            "Manches courtes"
+          ]
+        },
+        "atlet": {
+          "title": "Débardeur côtelé marine",
+          "sub": "Débardeur près du corps à encolure ronde profonde.",
+          "tags": [
+            "Encolure profonde",
+            "Coupe ajustée",
+            "Bords bordés"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Chemise blanche classique",
+          "sub": "Chemise ample à manches longues, ourlet arrondi plus long au dos.",
+          "tags": [
+            "Oversize",
+            "Ourlet arrondi",
+            "Manches longues"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Blouse à boutonnage asymétrique",
+          "sub": "Blouse à col montant et manches bouffantes, au boutonnage asymétrique.",
+          "tags": [
+            "Col montant",
+            "Boutonnage asymétrique",
+            "Manches bouffantes"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Chemise blanche froncée",
+          "sub": "Chemise ajustée, froncée sur le devant, avec poignets à nouer.",
+          "tags": [
+            "Devant froncé",
+            "Poignets à nouer",
+            "Ajustée"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Top à basque gris",
+          "sub": "Top en maille sans manches, ajusté, à basque.",
+          "tags": [
+            "Basque",
+            "Sans manches",
+            "Col rond"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Gilet sans manches beige col V",
+          "sub": "Gilet en maille boutonné à col V.",
+          "tags": [
+            "Col V",
+            "Boutonné",
+            "Emmanchures côtelées"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Robe midi kaki",
+          "sub": "Robe midi ceinturée à manches ballon et jupe asymétrique.",
+          "tags": [
+            "Longueur midi",
+            "Manches ballon",
+            "Ceinturée"
+          ]
+        },
+        "denim-ceket": {
+          "title": "Veste en denim col V",
+          "sub": "Veste en denim ajustée à col V, surpiqûres contrastées et boutons métalliques.",
+          "tags": [
+            "Surpiqûres contrastées",
+            "Coupe à basque",
+            "Boutons métalliques"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Jean barrel",
+          "sub": "Jean taille haute à jambe barrel.",
+          "tags": [
+            "Taille haute",
+            "Jambe barrel",
+            "Pleine longueur"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "N° au registre du commerce",
+    "footerMersis": "N° MERSİS",
+    "privacy": {
+      "lead": "En tant que responsable du traitement au sens de la loi turque n° 6698 sur la protection des données personnelles (KVKK), nous traitons vos données personnelles comme décrit ci-dessous. Les visiteurs qui nous contactent depuis l’Union européenne conservent également leurs droits au titre du Règlement général sur la protection des données (RGPD).",
+      "sections": [
+        {
+          "h": "Responsable du traitement",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "Données traitées",
+          "p": [
+            "Les nom et prénom, nom de la marque ou de la société, adresse e-mail, numéro de téléphone facultatif et détails de la demande (famille de produits, quantité, date visée, remarques) que vous indiquez dans le formulaire. Lorsque vous nous contactez directement par e-mail ou par téléphone, les coordonnées et la correspondance que vous nous transmettez."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Finalités",
+          "p": [],
+          "ul": [
+            "Étudier votre demande et vous répondre",
+            "Mener les échanges préliminaires sur les produits, échantillons, prix et la production",
+            "Gérer les démarches contractuelles si une collaboration est engagée",
+            "Respecter nos obligations légales"
+          ]
+        },
+        {
+          "h": "Bases juridiques",
+          "p": [
+            "Nous traitons vos données en vertu de l’article 5(2) de la KVKK, au motif que le traitement est (c) directement lié à la conclusion ou à l’exécution d’un contrat, (ç) nécessaire au respect de nos obligations légales et (f) nécessaire à notre intérêt légitime à répondre aux demandes professionnelles, sous réserve de ne pas porter atteinte à vos droits et libertés fondamentaux. Pour les visiteurs de l’UE, cela correspond à l’article 6(1)(b), (c) et (f) du RGPD."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Mode de collecte",
+          "p": [
+            "Vos données sont collectées par voie électronique lorsque vous nous les transmettez via le formulaire, par e-mail ou par téléphone. Le formulaire n’envoie rien tant que vous n’avez pas cliqué sur « Partager »."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Transferts",
+          "p": [
+            "Le contenu du formulaire nous est transmis par e-mail via le service FormSubmit (formsubmit.co), dont les serveurs peuvent se trouver hors de Turquie. Ce transfert a pour seul objet de nous faire parvenir votre demande et respecte l’article 9 de la KVKK. Par ailleurs, vos données ne sont communiquées qu’aux autorités compétentes lorsque la loi l’exige et, en cas de collaboration, à nos partenaires de production dans la mesure nécessaire à votre demande. Nous ne vendons jamais vos données et ne les transmettons pas à des tiers à des fins de marketing."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Durée de conservation",
+          "p": [
+            "La correspondance liée aux demandes est conservée au maximum 2 ans si aucune relation d’affaires ne s’ensuit, et sinon pendant les durées de conservation et de prescription prévues par la loi. Elle est ensuite supprimée, détruite ou anonymisée."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Vos droits",
+          "p": [
+            "En vertu de l’article 11 de la KVKK (et des articles 15 à 21 du RGPD pour les visiteurs de l’UE), vous pouvez :"
+          ],
+          "ul": [
+            "savoir si vos données sont traitées et demander des informations à ce sujet",
+            "connaître la finalité du traitement et vérifier que les données sont utilisées en conséquence",
+            "connaître les tiers, en Turquie ou à l’étranger, auxquels les données sont transférées",
+            "demander la rectification de données incomplètes ou inexactes, leur suppression ou destruction lorsque les conditions sont réunies, et la notification de ces mesures aux destinataires",
+            "vous opposer à un résultat qui vous est défavorable et découle exclusivement d’une analyse automatisée",
+            "demander réparation d’un dommage causé par un traitement illicite"
+          ]
+        },
+        {
+          "h": "Exercer vos droits",
+          "p": [
+            "Vous pouvez adresser votre demande par écrit à l’adresse ci-dessus ou par e-mail à {email}. Nous y répondons gratuitement dans un délai de 30 jours au plus."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Ce site n’utilise ni cookies, ni suivi des visiteurs, ni outils publicitaires. Seule la langue choisie est conservée dans le stockage local de votre navigateur ; elle ne contient aucune donnée personnelle et peut être effacée dans les réglages du navigateur."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": "Ceci est une traduction ; la version turque fait foi."
+    }
   },
   "es": {
     "meta": "TrendOffice — oficina de sourcing global en Estambul desde 2009. Desarrollo de producto guiado por tendencias, selección de fabricantes, muestras, calidad y envío para punto, tejido plano, tricot y denim.",
@@ -1308,14 +1996,8 @@ window.TREND_COPY = {
     "photoAlt": "La oficina de TrendOffice en Estambul",
     "photoCaption": "Nuestra oficina en Estambul.",
     "photoSub": "Bahçelievler, Estambul",
-    "materialsKicker": "01 / Especialización en materiales y productos",
-    "materialsTitle": "Una buena colección empieza con el tejido adecuado.",
-    "materialsIntro": "En mujer, hombre y accesorios, gestionamos la selección de fabricantes y tejidos en cuatro categorías según su colección.",
     "materialHint": "Categorías de producto",
-    "materialLabel": "Selección de texturas",
     "materialScope": "Técnicas destacadas",
-    "materialCta": "Hablemos de esta categoría",
-    "materialAlt": "Textura de tejido ilustrativa para {name}",
     "fabrics": [
       {
         "name": "Jersey",
@@ -1359,23 +2041,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Nuestro enfoque",
-    "aboutTitle": "El punto de contacto de su marca en Türkiye.",
-    "aboutText": "Entre su equipo y nuestra red de fabricantes: comunicación clara y seguimiento constante, desde la selección hasta la entrega.",
-    "aboutCards": [
-      [
-        "La elección adecuada",
-        "Selección del fabricante según la categoría, cantidad, precio y calidad esperados."
-      ],
-      [
-        "Un único interlocutor",
-        "Comunicación coordinada durante muestras, revisiones, plazos y producción."
-      ],
-      [
-        "Avance visible",
-        "Seguimiento periódico de aprobaciones, controles de calidad y preparación de envíos."
-      ]
-    ],
-    "networkNote": "Nuestra red de socios de producción",
     "factoryDistribution": "7 jersey · 3 tejido plano · 3 tricot · 2 denim",
     "processKicker": "03 / De la solicitud a la entrega",
     "processTitle": "¿Qué asumimos en cada etapa?",
@@ -1449,7 +2114,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Hablemos de una colaboración",
     "mapKicker": "04 / Nuestros mercados",
-    "mapTitle": "De Estambul a marcas de cinco países.",
+    "mapTitle": "De Estambul a marcas de todo el mundo.",
     "mapIntro": "Conectamos nuestra red de fabricantes en Türkiye con marcas de Grecia, Reino Unido, Francia, EAU y Estados Unidos.",
     "mapAlt": "Mapa de conexiones entre Estambul y nuestros mercados",
     "marketNames": [
@@ -1482,7 +2147,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Paso",
     "optional": "Opcional",
-    "required": "Obligatorio",
     "stepTitles": [
       "¿En qué colección está trabajando?",
       "¿Dónde necesita apoyo?",
@@ -1544,7 +2208,6 @@ window.TREND_COPY = {
     "successTitle": "Su solicitud se ha enviado.",
     "successText": "Hemos recibido sus datos para revisarlos. Le responderemos por correo electrónico.",
     "errorText": "No hemos podido confirmar el envío. Sus datos siguen disponibles; inténtelo de nuevo o continúe por correo.",
-    "retry": "Reintentar",
     "emailFallback": "Continuar por correo",
     "newRequest": "Crear otra solicitud",
     "contactKicker": "Contacto",
@@ -1554,18 +2217,7 @@ window.TREND_COPY = {
     "footerLine": "Oficina de sourcing global en Estambul desde 2009.",
     "backTop": "Volver arriba",
     "noscript": "Active JavaScript para utilizar el formulario o escriba a gfayat@trendoffice.com.tr.",
-    "relationshipBrandLabel": "Su marca",
-    "relationshipBrandTitle": "Lo que necesita su colección",
-    "relationshipNeeds": [
-      "Colección",
-      "Cantidad prevista",
-      "Expectativas de calidad"
-    ],
-    "relationshipOfficeTitle": "Su equipo en Estambul.",
-    "relationshipOfficeText": "Coordinamos cada detalle entre su marca y nuestra red de fabricantes.",
-    "relationshipNetworkLabel": "Red de fabricantes",
     "relationshipCta": "Descubra el proceso",
-    "relationshipTabsLabel": "Nuestra forma de trabajar",
     "mapMotion": "Animación del mapa",
     "mapPause": "Pausar animación",
     "mapPlay": "Iniciar animación",
@@ -1585,20 +2237,228 @@ window.TREND_COPY = {
       "Coordinación con clientes y proveedores"
     ],
     "privacyLink": "Aviso de privacidad",
-    "privacyTitle": "Privacidad y datos personales",
-    "privacyController": "Responsable del tratamiento: TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler, Estambul, Türkiye",
+    "privacyTitle": "Aviso de privacidad",
     "mapsLink": "Abrir en Maps",
     "addressCity": "34196 Bahçelievler, Estambul, Türkiye",
-    "privacyText": [
-      "Los datos que comparte en el formulario (marca, nombre, correo electrónico, teléfono y detalles de la solicitud) se tratan únicamente para estudiar su solicitud y responderle.",
-      "Solo se envían al pulsar «Compartir», por correo electrónico a gfayat@trendoffice.com.tr mediante el servicio de envío de formularios FormSubmit (formsubmit.co). El sitio no guarda los datos del formulario en su navegador; solo se guarda su preferencia de idioma.",
-      "Para acceder a sus datos, rectificarlos o suprimirlos conforme al RGPD y a la ley turca de protección de datos (KVKK), escriba a gfayat@trendoffice.com.tr."
-    ],
     "clientsMore": "Otras marcas bajo NDA",
     "footerRights": "Todos los derechos reservados.",
     "copyEmail": "Copiar",
     "copied": "Copiado",
-    "copyAria": "Copiar la dirección de correo"
+    "copyAria": "Copiar la dirección de correo",
+    "networkTitle": "Una sola conexión,",
+    "networkEmphasis": "15 fabricantes.",
+    "networkIntro": "Su marca solo habla con nosotros. Elegimos en nuestra red el fabricante adecuado para su producto y gestionamos el proceso con él.",
+    "networkBrand": "Su marca",
+    "networkAlt": "Su marca se conecta con TrendOffice mediante un único vínculo; TrendOffice, con 15 fabricantes: 7 de punto, 3 de tejido plano, 3 de tricot y 2 de denim.",
+    "showcase": {
+      "kicker": "01 / Gama de productos",
+      "titleA": "Cuatro grupos de tejido,",
+      "titleB": "desde todos los ángulos.",
+      "intro": "Una pequeña selección de las prendas que hemos desarrollado, del jersey al denim. Cada prenda gira sola; arrástrela o use las flechas para girarla usted mismo.",
+      "drag": "↔ Arrastre para girar",
+      "prev": "Ángulo anterior",
+      "next": "Ángulo siguiente",
+      "pause": "Detener el giro",
+      "play": "Girar",
+      "angles": [
+        "Frente",
+        "Frente · derecha",
+        "Lado derecho",
+        "Espalda · derecha",
+        "Espalda",
+        "Espalda · izquierda",
+        "Lado izquierdo",
+        "Frente · izquierda"
+      ],
+      "pickLabel": "{cat} · {n} prendas de la selección",
+      "moreTitle": "Para otras prendas de este grupo",
+      "moreLink": "Contáctenos →",
+      "stageAria": "{name}, vista de 360°. Arrastre o use las teclas de flecha para girarla.",
+      "cta": "Iniciar un brief para este grupo",
+      "stripLead": "Lo que ve es solo una selección.",
+      "stripText": "En cada grupo trabajamos con muchos otros patrones, tejidos y avíos; si la prenda que busca no está aquí, escríbanos.",
+      "stripCta": "Contáctenos para otros productos",
+      "items": {
+        "tisort": {
+          "title": "Camiseta estampada burdeos",
+          "sub": "Camiseta de manga corta y corte clásico con estampado enmarcado en el delantero.",
+          "tags": [
+            "Estampado localizado",
+            "Cuello redondo",
+            "Manga corta"
+          ]
+        },
+        "atlet": {
+          "title": "Camiseta de tirantes acanalada azul marino",
+          "sub": "Camiseta de tirantes ajustada con escote redondo profundo.",
+          "tags": [
+            "Escote profundo",
+            "Corte ajustado",
+            "Ribetes"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Camisa blanca clásica",
+          "sub": "Camisa holgada de manga larga con bajo redondeado, más larga por detrás.",
+          "tags": [
+            "Oversize",
+            "Bajo redondeado",
+            "Manga larga"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Blusa con abotonadura asimétrica",
+          "sub": "Blusa de cuello mao con mangas abullonadas y abotonadura asimétrica.",
+          "tags": [
+            "Cuello mao",
+            "Cierre asimétrico",
+            "Manga abullonada"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Camisa blanca fruncida",
+          "sub": "Camisa entallada con frunce delantero y puños con lazada.",
+          "tags": [
+            "Frunce delantero",
+            "Puños con lazada",
+            "Entallada"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Top gris con peplum",
+          "sub": "Top de punto sin mangas y entallado, con peplum.",
+          "tags": [
+            "Peplum",
+            "Sin mangas",
+            "Cuello redondo"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Chaleco beige de cuello en V",
+          "sub": "Chaleco de punto abotonado con cuello en V.",
+          "tags": [
+            "Cuello en V",
+            "Abotonado",
+            "Sisas acanaladas"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Vestido midi caqui",
+          "sub": "Vestido midi con mangas globo, cinturón y falda asimétrica.",
+          "tags": [
+            "Largo midi",
+            "Manga globo",
+            "Con cinturón"
+          ]
+        },
+        "denim-ceket": {
+          "title": "Chaqueta denim de cuello en V",
+          "sub": "Chaqueta denim entallada de cuello en V, con pespuntes en contraste y botones metálicos.",
+          "tags": [
+            "Pespuntes en contraste",
+            "Corte peplum",
+            "Botones metálicos"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Vaquero barrel",
+          "sub": "Vaquero de tiro alto con pierna barrel.",
+          "tags": [
+            "Tiro alto",
+            "Pierna barrel",
+            "Largo completo"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "N.º de Registro Mercantil",
+    "footerMersis": "N.º MERSİS",
+    "privacy": {
+      "lead": "Como responsables del tratamiento conforme a la Ley turca n.º 6698 de Protección de Datos Personales (KVKK), tratamos sus datos personales según se describe a continuación. Los visitantes que nos contactan desde la Unión Europea conservan además sus derechos en virtud del Reglamento General de Protección de Datos (RGPD).",
+      "sections": [
+        {
+          "h": "Responsable del tratamiento",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "Datos que tratamos",
+          "p": [
+            "El nombre y apellidos, nombre de la marca o empresa, correo electrónico, teléfono opcional y los detalles de la solicitud (grupo de producto, cantidad, fecha objetivo, notas) que facilita en el formulario. Si nos contacta directamente por correo electrónico o teléfono, los datos de contacto y la correspondencia que nos envía."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Finalidades",
+          "p": [],
+          "ul": [
+            "Estudiar su solicitud y responderle",
+            "Mantener conversaciones previas sobre productos, muestras, precios y producción",
+            "Gestionar los trámites contractuales si iniciamos una colaboración",
+            "Cumplir nuestras obligaciones legales"
+          ]
+        },
+        {
+          "h": "Bases jurídicas",
+          "p": [
+            "Tratamos sus datos conforme al artículo 5(2) de la KVKK porque el tratamiento (c) está directamente relacionado con la celebración o ejecución de un contrato, (ç) es necesario para cumplir nuestras obligaciones legales y (f) es necesario para nuestro interés legítimo en responder a consultas comerciales, siempre que no perjudique sus derechos y libertades fundamentales. Para los visitantes de la UE, esto corresponde al artículo 6(1)(b), (c) y (f) del RGPD."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cómo los recogemos",
+          "p": [
+            "Sus datos se recogen por medios electrónicos cuando nos los envía a través del formulario, por correo electrónico o por teléfono. El formulario no envía nada hasta que pulsa «Compartir»."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Transferencias",
+          "p": [
+            "El contenido del formulario nos llega por correo electrónico a través del servicio FormSubmit (formsubmit.co), cuyos servidores pueden estar fuera de Türkiye. Esta transferencia se realiza solo para hacernos llegar su solicitud y conforme al artículo 9 de la KVKK. Fuera de ello, sus datos solo se comunican a las autoridades competentes cuando la ley lo exige y, si iniciamos una colaboración, a nuestros socios de fabricación en la medida que requiera su solicitud. Nunca vendemos sus datos ni los cedemos a terceros con fines de marketing."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Plazo de conservación",
+          "p": [
+            "La correspondencia de las solicitudes se conserva como máximo 2 años si no surge una relación comercial y, en caso contrario, durante los plazos de conservación y prescripción legales. Después se suprime, se destruye o se anonimiza."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Sus derechos",
+          "p": [
+            "Conforme al artículo 11 de la KVKK (y los artículos 15 a 21 del RGPD para visitantes de la UE), puede:"
+          ],
+          "ul": [
+            "saber si se tratan sus datos y solicitar información al respecto",
+            "conocer la finalidad del tratamiento y si los datos se usan conforme a ella",
+            "conocer los terceros, en Türkiye o en el extranjero, a quienes se transfieren",
+            "solicitar la rectificación de datos incompletos o inexactos, su supresión o destrucción cuando se cumplan los requisitos, y la notificación de estas medidas a los destinatarios",
+            "oponerse a un resultado desfavorable derivado exclusivamente de un análisis automatizado",
+            "reclamar la indemnización de los daños causados por un tratamiento ilícito"
+          ]
+        },
+        {
+          "h": "Cómo ejercerlos",
+          "p": [
+            "Puede enviar su solicitud por escrito a la dirección indicada o por correo electrónico a {email}. Responderemos de forma gratuita en un plazo máximo de 30 días."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Este sitio no utiliza cookies, seguimiento de visitantes ni herramientas publicitarias. Solo el idioma elegido se guarda en el almacenamiento local de su navegador; no contiene datos personales y puede borrarse desde los ajustes del navegador."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": "Esta es una traducción; prevalece la versión turca."
+    }
   },
   "it": {
     "meta": "TrendOffice — ufficio di sourcing globale a Istanbul dal 2009. Sviluppo prodotto guidato dai trend, selezione dei produttori, campionatura, qualità e spedizione per jersey, tessuto, maglieria e denim.",
@@ -1628,14 +2488,8 @@ window.TREND_COPY = {
     "photoAlt": "L’ufficio di TrendOffice a Istanbul",
     "photoCaption": "Il nostro ufficio a Istanbul.",
     "photoSub": "Bahçelievler, Istanbul",
-    "materialsKicker": "01 / Competenze su materiali e prodotti",
-    "materialsTitle": "Una buona collezione nasce dal tessuto giusto.",
-    "materialsIntro": "Per donna, uomo e accessori, gestiamo la selezione di produttori e tessuti in quattro categorie, in base alla tua collezione.",
     "materialHint": "Categorie di prodotto",
-    "materialLabel": "Selezione di texture",
     "materialScope": "Lavorazioni in evidenza",
-    "materialCta": "Parliamo di questa categoria",
-    "materialAlt": "Texture di tessuto illustrativa per {name}",
     "fabrics": [
       {
         "name": "Jersey",
@@ -1679,23 +2533,6 @@ window.TREND_COPY = {
       }
     ],
     "aboutKicker": "02 / Il nostro approccio",
-    "aboutTitle": "Il punto di contatto del tuo marchio in Turchia.",
-    "aboutText": "Tra il tuo team e la nostra rete di produttori: comunicazione chiara e monitoraggio costante, dalla selezione alla consegna.",
-    "aboutCards": [
-      [
-        "L’abbinamento giusto",
-        "Selezione del produttore in base a categoria, quantità, prezzo e qualità attesi."
-      ],
-      [
-        "Un unico referente",
-        "Comunicazione coordinata durante campionatura, revisioni, pianificazione e produzione."
-      ],
-      [
-        "Progressi visibili",
-        "Monitoraggio regolare di approvazioni, controlli qualità e preparazione delle spedizioni."
-      ]
-    ],
-    "networkNote": "La nostra rete di partner produttivi",
     "factoryDistribution": "7 jersey · 3 tessuti a navetta · 3 maglieria · 2 denim",
     "processKicker": "03 / Dal brief alla consegna",
     "processTitle": "Di cosa ci occupiamo in ogni fase?",
@@ -1769,7 +2606,7 @@ window.TREND_COPY = {
     ],
     "focusLink": "Parliamo di una collaborazione",
     "mapKicker": "04 / I mercati che serviamo",
-    "mapTitle": "Da Istanbul ai marchi di cinque paesi.",
+    "mapTitle": "Da Istanbul ai marchi di tutto il mondo.",
     "mapIntro": "Colleghiamo la nostra rete di produttori in Turchia con i marchi in Grecia, Regno Unito, Francia, EAU e Stati Uniti.",
     "mapAlt": "Mappa dei collegamenti tra Istanbul e i mercati che serviamo",
     "marketNames": [
@@ -1802,7 +2639,6 @@ window.TREND_COPY = {
     ],
     "stepPrefix": "Passaggio",
     "optional": "Facoltativo",
-    "required": "Obbligatorio",
     "stepTitles": [
       "A quale collezione stai lavorando?",
       "Dove hai bisogno di supporto?",
@@ -1864,7 +2700,6 @@ window.TREND_COPY = {
     "successTitle": "La tua richiesta è stata inviata.",
     "successText": "Abbiamo ricevuto i tuoi dati per valutarli. Ti risponderemo al tuo indirizzo e-mail.",
     "errorText": "Non è stato possibile confermare l’invio. I tuoi dati restano disponibili: riprova o continua via e-mail.",
-    "retry": "Riprova",
     "emailFallback": "Continua via e-mail",
     "newRequest": "Crea una nuova richiesta",
     "contactKicker": "Contatti",
@@ -1874,18 +2709,7 @@ window.TREND_COPY = {
     "footerLine": "Ufficio di sourcing globale a Istanbul dal 2009.",
     "backTop": "Torna in alto",
     "noscript": "Attiva JavaScript per usare il modulo oppure scrivi a gfayat@trendoffice.com.tr.",
-    "relationshipBrandLabel": "Il tuo marchio",
-    "relationshipBrandTitle": "Le esigenze della tua collezione",
-    "relationshipNeeds": [
-      "Collezione",
-      "Quantità prevista",
-      "Aspettative di qualità"
-    ],
-    "relationshipOfficeTitle": "Il tuo team a Istanbul.",
-    "relationshipOfficeText": "Coordiniamo ogni dettaglio tra il tuo marchio e la nostra rete di produttori.",
-    "relationshipNetworkLabel": "Rete di produttori",
     "relationshipCta": "Scopri il processo",
-    "relationshipTabsLabel": "Il nostro metodo di lavoro",
     "mapMotion": "Animazione della mappa",
     "mapPause": "Metti in pausa",
     "mapPlay": "Avvia animazione",
@@ -1905,19 +2729,227 @@ window.TREND_COPY = {
       "Coordinamento clienti e fornitori"
     ],
     "privacyLink": "Informativa sulla privacy",
-    "privacyTitle": "Privacy e dati personali",
-    "privacyController": "Titolare del trattamento: TrendOffice · Nish Residence, Çobançeşme Mah. Sanayi Cad. D Blok Kat 4 D:50, 34196 Bahçelievler, Istanbul, Turchia",
+    "privacyTitle": "Informativa sulla privacy",
     "mapsLink": "Apri in Maps",
     "addressCity": "34196 Bahçelievler, Istanbul, Turchia",
-    "privacyText": [
-      "I dati che condividi nel modulo (marchio, nome, e-mail, telefono e dettagli della richiesta) sono trattati solo per valutare la tua richiesta e risponderti.",
-      "Vengono inviati solo quando premi “Condividi”, via e-mail a gfayat@trendoffice.com.tr tramite il servizio di invio moduli FormSubmit (formsubmit.co). Il sito non conserva i dati del modulo nel tuo browser; viene salvata solo la preferenza di lingua.",
-      "Per accedere ai tuoi dati, rettificarli o cancellarli ai sensi del GDPR e della legge turca sulla protezione dei dati (KVKK), scrivi a gfayat@trendoffice.com.tr."
-    ],
     "clientsMore": "Altri marchi sotto NDA",
     "footerRights": "Tutti i diritti riservati.",
     "copyEmail": "Copia",
     "copied": "Copiato",
-    "copyAria": "Copia l’indirizzo e-mail"
+    "copyAria": "Copia l’indirizzo e-mail",
+    "networkTitle": "Un solo collegamento,",
+    "networkEmphasis": "15 produttori.",
+    "networkIntro": "Il tuo marchio parla solo con noi. Scegliamo nella nostra rete il produttore giusto per il tuo prodotto e gestiamo il processo con lui.",
+    "networkBrand": "Il tuo marchio",
+    "networkAlt": "Il tuo marchio è collegato a TrendOffice da un unico legame; TrendOffice è collegato a 15 produttori: 7 jersey, 3 tessuto, 3 maglieria, 2 denim.",
+    "showcase": {
+      "kicker": "01 / Gamma di prodotti",
+      "titleA": "Quattro gruppi di tessuto,",
+      "titleB": "da ogni angolazione.",
+      "intro": "Una piccola selezione dei capi che abbiamo sviluppato, dal jersey al denim. Ogni capo ruota da solo; trascinalo o usa le frecce per girarlo tu stesso.",
+      "drag": "↔ Trascina per ruotare",
+      "prev": "Angolazione precedente",
+      "next": "Angolazione successiva",
+      "pause": "Ferma la rotazione",
+      "play": "Ruota",
+      "angles": [
+        "Fronte",
+        "Fronte · destra",
+        "Lato destro",
+        "Retro · destra",
+        "Retro",
+        "Retro · sinistra",
+        "Lato sinistro",
+        "Fronte · sinistra"
+      ],
+      "pickLabel": "{cat} · {n} capi della selezione",
+      "moreTitle": "Per altri capi di questo gruppo",
+      "moreLink": "Contattaci →",
+      "stageAria": "{name}, vista a 360°. Trascina o usa i tasti freccia per ruotarla.",
+      "cta": "Avvia un brief per questo gruppo",
+      "stripLead": "Quello che vedi è solo una selezione.",
+      "stripText": "In ogni gruppo lavoriamo con molti altri modelli, tessuti e accessori; se il capo che cerchi non è qui, scrivici.",
+      "stripCta": "Contattaci per altri prodotti",
+      "items": {
+        "tisort": {
+          "title": "T-shirt bordeaux stampata",
+          "sub": "T-shirt a maniche corte, vestibilità classica, con stampa incorniciata sul davanti.",
+          "tags": [
+            "Stampa piazzata",
+            "Girocollo",
+            "Maniche corte"
+          ]
+        },
+        "atlet": {
+          "title": "Canotta a costine blu navy",
+          "sub": "Canotta aderente con scollo tondo profondo.",
+          "tags": [
+            "Scollo profondo",
+            "Slim fit",
+            "Bordi rifiniti"
+          ]
+        },
+        "klasik-gomlek": {
+          "title": "Camicia bianca classica",
+          "sub": "Camicia ampia a maniche lunghe con orlo arrotondato, più lunga dietro.",
+          "tags": [
+            "Oversize",
+            "Orlo arrotondato",
+            "Maniche lunghe"
+          ]
+        },
+        "asimetrik-bluz": {
+          "title": "Blusa con abbottonatura asimmetrica",
+          "sub": "Blusa con collo alla coreana, maniche a sbuffo e abbottonatura asimmetrica.",
+          "tags": [
+            "Collo alla coreana",
+            "Chiusura asimmetrica",
+            "Maniche a sbuffo"
+          ]
+        },
+        "buzgulu-gomlek": {
+          "title": "Camicia bianca arricciata",
+          "sub": "Camicia sciancrata con arricciatura sul davanti e polsini con laccio.",
+          "tags": [
+            "Davanti arricciato",
+            "Polsini con laccio",
+            "Sciancrata"
+          ]
+        },
+        "volanli-ust": {
+          "title": "Top grigio con peplo",
+          "sub": "Top in maglia smanicato e sciancrato, con peplo.",
+          "tags": [
+            "Peplo",
+            "Smanicato",
+            "Girocollo"
+          ]
+        },
+        "v-yaka-yelek": {
+          "title": "Gilet beige con scollo a V",
+          "sub": "Gilet in maglia abbottonato con scollo a V.",
+          "tags": [
+            "Scollo a V",
+            "Abbottonato",
+            "Giromanica a costine"
+          ]
+        },
+        "midi-elbise": {
+          "title": "Abito midi kaki",
+          "sub": "Abito midi con maniche a palloncino, cintura e gonna asimmetrica.",
+          "tags": [
+            "Lunghezza midi",
+            "Maniche a palloncino",
+            "Con cintura"
+          ]
+        },
+        "denim-ceket": {
+          "title": "Giacca in denim con scollo a V",
+          "sub": "Giacca in denim sciancrata con scollo a V, cuciture a contrasto e bottoni in metallo.",
+          "tags": [
+            "Cuciture a contrasto",
+            "Taglio peplo",
+            "Bottoni in metallo"
+          ]
+        },
+        "barrel-jean": {
+          "title": "Jeans barrel",
+          "sub": "Jeans a vita alta con gamba barrel.",
+          "tags": [
+            "Vita alta",
+            "Gamba barrel",
+            "Lunghezza intera"
+          ]
+        }
+      }
+    },
+    "footerRegistry": "N. Registro delle Imprese",
+    "footerMersis": "N. MERSİS",
+    "privacy": {
+      "lead": "In qualità di titolare del trattamento ai sensi della legge turca n. 6698 sulla protezione dei dati personali (KVKK), trattiamo i tuoi dati personali come descritto di seguito. Chi ci contatta dall’Unione europea conserva inoltre i diritti previsti dal Regolamento generale sulla protezione dei dati (GDPR).",
+      "sections": [
+        {
+          "h": "Titolare del trattamento",
+          "p": [
+            "{controller}"
+          ],
+          "ul": []
+        },
+        {
+          "h": "Dati trattati",
+          "p": [
+            "Nome e cognome, nome del marchio o dell’azienda, indirizzo e-mail, telefono facoltativo e dettagli della richiesta (gruppo di prodotto, quantità, data prevista, note) che indichi nel modulo. Se ci contatti direttamente via e-mail o telefono, i dati di contatto e la corrispondenza che ci invii."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Finalità",
+          "p": [],
+          "ul": [
+            "Valutare la tua richiesta e risponderti",
+            "Svolgere i colloqui preliminari su prodotti, campioni, prezzi e produzione",
+            "Gestire gli adempimenti contrattuali se avviamo una collaborazione",
+            "Adempiere ai nostri obblighi di legge"
+          ]
+        },
+        {
+          "h": "Basi giuridiche",
+          "p": [
+            "Trattiamo i tuoi dati ai sensi dell’articolo 5(2) della KVKK in quanto il trattamento è (c) direttamente connesso alla conclusione o all’esecuzione di un contratto, (ç) necessario per adempiere ai nostri obblighi di legge e (f) necessario per il nostro legittimo interesse a rispondere alle richieste commerciali, purché non pregiudichi i tuoi diritti e libertà fondamentali. Per chi si trova nell’UE, ciò corrisponde all’articolo 6(1)(b), (c) e (f) del GDPR."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Modalità di raccolta",
+          "p": [
+            "I dati sono raccolti in forma elettronica quando ce li invii tramite il modulo, via e-mail o per telefono. Il modulo non invia nulla finché non premi «Condividi»."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Trasferimenti",
+          "p": [
+            "Il contenuto del modulo ci viene recapitato via e-mail tramite il servizio FormSubmit (formsubmit.co), i cui server possono trovarsi fuori dalla Turchia. Questo trasferimento avviene solo per farci pervenire la tua richiesta e nel rispetto dell’articolo 9 della KVKK. Per il resto, i dati sono comunicati solo alle autorità competenti quando la legge lo richiede e, se avviamo una collaborazione, ai nostri partner produttivi nella misura necessaria alla tua richiesta. Non vendiamo mai i tuoi dati né li cediamo a terzi per finalità di marketing."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Conservazione",
+          "p": [
+            "La corrispondenza relativa alle richieste è conservata per un massimo di 2 anni se non nasce un rapporto commerciale; altrimenti per i periodi di conservazione e prescrizione previsti dalla legge. Al termine viene cancellata, distrutta o resa anonima."
+          ],
+          "ul": []
+        },
+        {
+          "h": "I tuoi diritti",
+          "p": [
+            "Ai sensi dell’articolo 11 della KVKK (e degli articoli 15–21 del GDPR per chi si trova nell’UE), puoi:"
+          ],
+          "ul": [
+            "sapere se i tuoi dati sono trattati e chiedere informazioni in merito",
+            "conoscere la finalità del trattamento e se i dati sono usati di conseguenza",
+            "conoscere i terzi, in Turchia o all’estero, a cui i dati sono trasferiti",
+            "chiedere la rettifica di dati incompleti o inesatti, la cancellazione o distruzione quando ne ricorrono le condizioni e la comunicazione di tali interventi ai destinatari",
+            "opporti a un risultato a te sfavorevole derivante esclusivamente da un’analisi automatizzata",
+            "chiedere il risarcimento del danno causato da un trattamento illecito"
+          ]
+        },
+        {
+          "h": "Come esercitarli",
+          "p": [
+            "Puoi inviare la tua richiesta per iscritto all’indirizzo indicato sopra o via e-mail a {email}. Risponderemo gratuitamente entro 30 giorni al massimo."
+          ],
+          "ul": []
+        },
+        {
+          "h": "Cookie",
+          "p": [
+            "Questo sito non usa cookie, tracciamento dei visitatori o strumenti pubblicitari. Solo la lingua scelta è salvata nella memoria locale del browser; non contiene dati personali e può essere cancellata dalle impostazioni del browser."
+          ],
+          "ul": []
+        }
+      ],
+      "langNote": "Questa è una traduzione; prevale la versione turca."
+    }
   }
 };
