@@ -1,7 +1,7 @@
 # TrendOffice — Revize site
 
 ## Yedinci revizyon (9 Aralık 2026)
-- **01 / Ürün yelpazesi** yenilendi: eski kumaş dokusu kartı yerine 360° ürün vitrini (`showcase.js`, `v7.css`). Dört sekme (Örme, Dokuma, Triko, Denim), toplam 10 ürün. Ürün manken üzerinde kendi etrafında döner (8 açı, her 45°); sürükleyerek, ok tuşlarıyla, ileri/geri butonlarıyla veya açı göstergesindeki noktalarla çevrilebilir. Elle çevrildikten 2,5 sn sonra otomatik dönüş sürer; bölüm ekranda değilken ve “hareketi azalt” tercihinde durur.
+- **01 / Ürün yelpazesi** yenilendi: eski kumaş dokusu kartı yerine 360° ürün vitrini (`showcase.js`, `v7.css`). Dört sekme (Örme, Dokuma, Triko, Denim), toplam 10 ürün. Ürün manken üzerinde sabit durur (8 açı, her 45°); ziyaretçi ▶ tuşuna basınca dönmeye başlar, ❚❚ ile durur. Sürükleyerek, ok tuşlarıyla, ileri/geri butonlarıyla veya açı göstergesindeki noktalarla da çevrilebilir. Dönerken elle çevrilirse 2,5 sn sonra dönüş sürer; bölüm ekranda değilken durur.
 - Kareler `assets/360/<ürün>/000.webp … 315.webp` (960 × 1200) ve küçük görsel `thumb.webp`. Yalnızca ekrandaki ürünün kareleri yüklenir (bir ürün yaklaşık 250 KB).
 - Sekmenin altında ürün grubunun kapsamı ve öne çıkan uygulamalar (eski bölümdeki metinler) duruyor.
 - “Bu ürün grubu için brief başlatın” butonu formda ilgili ürün grubunu seçili getirir.

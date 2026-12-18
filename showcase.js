@@ -1,7 +1,7 @@
 /* 360° product range (section 01).
-   Each product has 8 photos taken around the mannequin (every 45°). The product turns by itself,
-   holding each angle and dissolving to the next; it can be dragged, stepped with the buttons or arrow keys,
-   or set to an angle from the dial. Frames load only for the product on screen. */
+   Each product has 8 photos taken around the mannequin (every 45°). It stands still until the visitor
+   presses play; then it turns, holding each angle and dissolving to the next. It can also be dragged,
+   stepped with the buttons or arrow keys, or set to an angle from the dial. Frames load only for the product on screen. */
 (() => {
   'use strict';
   const stage = document.getElementById('scStage');
@@ -21,7 +21,7 @@
   const src = (slug,a) => `assets/360/${slug}/${String(a).padStart(3,'0')}.webp`;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const imgs = stage.querySelectorAll('img');
-  let gi = 0, pi = 0, idx = 0, front = 0, turns = 0, playing = !reduce.matches, visible = false, lastUser = 0, timer = 0, ready = false;
+  let gi = 0, pi = 0, idx = 0, front = 0, turns = 0, playing = false, visible = false, lastUser = 0, timer = 0, ready = false;
   const cache = {};
   const frames = slug => cache[slug] ||= ANG.map(a => { const im = new Image(); im.decoding = 'async'; im.src = src(slug,a); return im; });
   const slug = () => GROUPS[gi][pi][0];
@@ -118,7 +118,10 @@
   $('scNext').addEventListener('click',() => { touch(); show(idx + 1); });
   $('scPlay').addEventListener('click',() => {
     playing = !playing; $('scPlay').textContent = playing ? '❚❚' : '▶';
-    $('scPlay').setAttribute('aria-label',t(playing ? 'showcase.pause' : 'showcase.play')); restart();
+    $('scPlay').classList.toggle('is-playing',playing);
+    $('scPlay').setAttribute('aria-label',t(playing ? 'showcase.pause' : 'showcase.play'));
+    if (playing) { lastUser = 0; stage.classList.add('used'); if (ready) show(idx + 1); }   // start turning right away
+    restart();
   });
   if (!playing) $('scPlay').textContent = '▶';
   stage.addEventListener('keydown',e => {

@@ -154,3 +154,7 @@
 @media(max-width:620px){.footer-legal>span{display:block;white-space:normal}.footer-legal span+span::before{content:none}}
 .footer-legal>span:last-child{display:block}
 .footer-legal>span:last-child::before{content:none}
+
+/* play button: filled when the product is turning */
+.sc-ctrl #scPlay.is-playing{background:var(--wine);border-color:var(--wine);color:#fff}
+@media(hover:hover){.sc-ctrl #scPlay.is-playing:hover{background:#94703f;border-color:#94703f;color:#fff}}
