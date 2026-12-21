@@ -158,3 +158,57 @@
 /* play button: filled when the product is turning */
 .sc-ctrl #scPlay.is-playing{background:var(--wine);border-color:var(--wine);color:#fff}
 @media(hover:hover){.sc-ctrl #scPlay.is-playing:hover{background:#94703f;border-color:#94703f;color:#fff}}
+
+/* ===== v7.2: cursor keeps its colours; smaller over anything clickable ===== */
+.cursor-art{transition:width .22s var(--ease),height .22s var(--ease),left .22s var(--ease),top .22s var(--ease),transform .12s}
+.cursor-walker.is-hovering .cursor-art{width:29px;height:33px;left:-14.5px;top:-16.5px}
+.cursor-walker.is-pressing .cursor-art{transform:scaleX(var(--cursor-facing,1)) rotate(var(--cursor-lean,0deg)) scale(.86)}
+.cursor-hotspot{background:var(--wine);box-shadow:0 0 0 1.5px #fbf7f0cc;transition:transform .2s var(--ease)}
+.cursor-walker.is-hovering .cursor-hotspot{transform:scale(1.25)}
+/* on dark grounds: same artwork, a fine paper-coloured outline instead of recolouring */
+.cursor-walker.on-dark .cursor-art img{opacity:1;filter:drop-shadow(0 0 .7px #fbf7f0) drop-shadow(0 0 .7px #fbf7f0)}
+.cursor-walker.on-dark .cursor-contrast{opacity:0}
+.cursor-walker.on-dark .cursor-hotspot{background:var(--wine);box-shadow:0 0 0 1.5px #fbf7f0}
+
+/* ===== v7.2: quieter hover states (no gold sweeps, glows or growing text) ===== */
+:root{--hover-tint:#7b2d3e0a;--hover-line:#cbb69b;--wine-deep:#5f2131}
+/* pills, cards, toggles: a soft tint fades in, no sweep */
+.header-cta,.language-toggle,.language-menu button,.button-quiet,.map-legend button,.map-motion,.copy-email,.nw-legend button,
+.material-button,.choice,.process-step summary,.approach-tab,.sc-tab,.sc-pick>span{
+  background-image:none!important;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .12s}
+/* filled buttons: deepen the colour, nudge the arrow */
+.button-primary{background-image:none!important;transition:background-color .3s var(--ease),transform .12s,box-shadow .3s}
+/* text links: a thin wine rule draws in */
+.text-link{background-image:linear-gradient(currentColor,currentColor);background-size:0% 1px}
+.main-nav>a:after{background:var(--wine);height:1px}
+/* contact lines: no box, no scaling; the rule under the line turns wine */
+.contact-link:before{display:none}
+.contact-link:after{height:1px;background:var(--wine)}
+.contact-link .contact-text{transform:none!important}
+.contact-link .contact-arrow{transition:transform .35s var(--ease)}
+@media(hover:hover){
+  .header-cta:hover,.language-toggle:hover,.map-motion:hover{background-color:transparent;color:var(--wine-deep)}
+  .header-cta:hover{border-color:var(--wine-deep)}
+  .header-cta:hover>span:last-child{transform:translate(2px,-2px)}
+  .language-menu button:hover{background-color:var(--cream)}
+  .button-quiet:hover,.map-legend button:hover,.copy-email:hover,.nw-legend button:hover,.choice:hover,.material-button:hover,.approach-tab:hover{background-color:var(--hover-tint);border-color:var(--hover-line);color:inherit}
+  .process-step summary:hover{background-color:transparent}
+  .process-step summary:hover strong{color:var(--wine-deep)}
+  .text-link:hover,.main-nav>a:hover{color:var(--wine-deep)}
+  .text-link:hover{background-size:100% 1px}
+  .button-primary:hover{background-color:var(--wine-deep);transform:none;box-shadow:none}
+  .button-primary:hover>span[aria-hidden]{transform:translateX(3px)}
+  .contact-link:hover{color:var(--wine)}
+  .contact-link:hover .contact-arrow{transform:translate(3px,-3px)}
+  .footer-contact a:hover,.footer-contact .privacy-link:hover,.back-top:hover,.privacy-note .privacy-link:hover{color:#fbf7f0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  /* 360° showcase controls follow the same language */
+  .sc-tab:hover{background-color:transparent;color:var(--ink)}
+  .sc-pick:hover{border-color:var(--hover-line)}
+  .sc-pick:hover>span{background-color:var(--hover-tint)}
+  .sc-ctrl button:hover,.sc-more:hover{border-color:var(--hover-line);color:var(--wine);background-color:var(--hover-tint)}
+  .sc-ctrl #scPlay.is-playing:hover{background:var(--wine-deep);border-color:var(--wine-deep);color:#fff}
+  .sc-strip-link:hover{background-color:var(--wine);border-color:var(--wine);color:#fff}
+  .sc-dial .pt:hover{fill:var(--wine)}
+}
+.contact-link:active .contact-arrow{transform:translate(1px,-1px)}
+.button-primary:active{transform:scale(.98)}

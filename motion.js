@@ -69,6 +69,9 @@
     document.body.classList.add('custom-cursor-on');
     cursor.classList.add('is-active');trail.classList.add('is-active');schedule();
   },{passive:true});
+  // a short press: the walker dips slightly so the click point reads clearly
+  window.addEventListener('pointerdown',event => {if (event.pointerType==='mouse') cursor.classList.add('is-pressing');},{passive:true});
+  window.addEventListener('pointerup',() => cursor.classList.remove('is-pressing'),{passive:true});
   window.addEventListener('pointerout',event => {if (!event.relatedTarget) hideCursor();});
   window.addEventListener('blur',hideCursor);
   document.addEventListener('keydown',event => {if (event.key==='Tab' || event.key==='Escape') hideCursor();});
